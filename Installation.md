@@ -2,16 +2,16 @@
 
 The installation depends on different steps:
 
-Hardware
+## Hardware
 The hardware used is a ESP32-CAM module with an OV2640 camera module attached, a SD-Card slot and 4 MB of additional PSIRAM. It can be easly found on the typcial internet stores, searching for ESP32-CAM for less than 5 EUR.
 
 For the first firmware flashing a USB -> UART board is needed. Later version can be flashed with OTA over the WLAN.
 
-Firmware flashing
+## Firmware flashing
 
 The flashing of the firmware can be done  with the "Flash Download Tool" from espressif, that can found [here](https://www.espressif.com/en/support/download/other-tools) 
 
-The firmware for the ESP32 consists of 3 parts and can be found here.
+The firmware for the ESP32 consists of 3 parts and can be found [here](https://github.com/jomjol/AI-on-the-edge-device/tree/master/firmware).
 * bootloader.bin
 * partitions.bin
 * firmware.bin
@@ -28,4 +28,5 @@ Download and extract the Flash tool, after starting choose "Developer Mode", the
 
 Alternatively it can be directly flashed from the development environment - here PlatformIO. But this is rather for expierenced users, as the whole development chain needs to be installed for compilation.
 
-Configuration
+## SD-Card
+The Programm expects a SD-Card installed with certain directory and file structure on the SD-Card in order to work properly. For the first setup make a copy of the SD-Card subdirectory to the root of the sd-card.
