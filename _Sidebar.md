@@ -1,6 +1,6 @@
-[Home](/home)
+[[Home]]
 
-[Installation](/installation)
+[[Installation]]
 
 [Configuration](/Configuration)
 
