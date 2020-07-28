@@ -1,4 +1,7 @@
-Home
-Installation
-Configuration
-Version
+[Home](/home)
+
+[Installation](/installation)
+
+[Configuration](/Configuration)
+
+[Version](/Version)
