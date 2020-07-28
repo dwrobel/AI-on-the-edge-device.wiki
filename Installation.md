@@ -29,4 +29,4 @@ Download and extract the Flash tool, after starting choose "Developer Mode", the
 Alternatively it can be directly flashed from the development environment - here PlatformIO. But this is rather for expierenced users, as the whole development chain needs to be installed for compilation.
 
 ## SD-Card
-The Programm expects a SD-Card installed with certain directory and file structure on the SD-Card in order to work properly. For the first setup make a copy of the SD-Card subdirectory to the root of the sd-card.
+The Programm expects a SD-Card installed with certain directory and file structure on the SD-Card in order to work properly. For the first setup make a copy of the SD-Card [subdirectory](https://github.com/jomjol/AI-on-the-edge-device/tree/master/sd-card)to the root of the sd-card.
