@@ -116,5 +116,15 @@ Intervall = 4.85
 ```
 This paragraph is used to automatically trigger the periodic automated readout.
 
-| AutoStart| Automatically trigger the readout after startup |  |
-| Intervall | Readout intervall in minutes  | Values smaller than 2 minutes do not make sense, as this is the time for one detection |
+
+
+| Parameter | Meaning                                         | Options/Examples                                             |
+| --------- | ----------------------------------------------- | ------------------------------------------------------------ |
+| AutoStart | Automatically trigger the readout after startup |                                                              |
+| Intervall | Readout intervall in minutes                    | Values smaller than 2 minutes do not make sense, as this is the time for one detection |
+
+
+
+### [Ende]
+
+No function, just to mark, that the config is done!
