@@ -1,8 +1,13 @@
-[[Home]]
+### [[Home]]
+
+[[Installation]]
+
+[[Configuration]]
 
 
 
-Neural Network Background
+### Neural Network Background
+(link to other git-hub pages)
 
 * Digits
 	* [Overview](https://github.com/jomjol/neural-network-digital-counter-readout)
