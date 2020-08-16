@@ -6,9 +6,7 @@ The installation depends on different steps:
 #### ESP32-CAM
 
 * OV2640 camera module
-
 *  SD-Card slot 
-
 * 4 MB PSRAM. 
 
 It can be easily found on the typical internet stores, searching for ESP32-CAM for less than 10 EUR.
@@ -17,15 +15,13 @@ It can be easily found on the typical internet stores, searching for ESP32-CAM f
 
 For first time flashing the firmware a USB -> UART connector is needed. Later firmware upgrades than can be flashed via OTA.
 
-Case
-
 #### Power supply
 
 For power supply a 5V source is needed. Most easily this can be done via an USB power supply.
 
 **Attention:** in several internet forums there are problems reported, in case the ESP32-CAM is only supplied with 3.3V.
 
-#### Case
+#### Housing
 
 A small 3D-printable example for a very small case can be found in Thingiverse here:
 
@@ -34,11 +30,12 @@ A small 3D-printable example for a very small case can be found in Thingiverse h
 
 
 
-### ### Wiring
+### Wiring
 
 Beside the 5V power supply, only for the first flashing a connection to the USB-UART connector, including a short cut of GPIO0 to GND for bootloader start.
 
 A example for wiring can be found here:
+
 <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/wiring.png" width="600"> 
 
 
