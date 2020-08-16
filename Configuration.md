@@ -14,8 +14,44 @@ It is normal, that at first one or two times a pending connection is indicated
 
 Details on the image recognition flow can be found in the other project here: https://github.com/jomjol/water-meter-system-complete/blob/master/images/Alignment_procedure_draft.pdf
 
-As here the ini-file parsing needed to be simplified, a slightly different syntax compared to the docker version was necessary. A detailed explantion will be given in a further version. For the beginning a very brief overview will be given below.
-**Attention**: the exact spelling, including captial letters is important for a error free usage.
+The ```config.ini``` here has the same functionality and options, but a slightly different syntax due to a own written ini-parser is used.
+**Attention**: the exact spelling, including capital letters is important.
+
+The principle is very simple and can most easily be described as a flow of processing steps. Each step has a dedicated parameter description in the ``config.ini``, which is indicated by brackets ```[name_of_step]```. The steps are processed in the order written in the config file. That means, that you first have to describe the image taking, then the aligning and cutting and only after that you can start to config a neural network. The last step is the post processing.
+
+
+
+##  Processing steps - Overview
+
+In the following you get a short overview over the availalbe steps. This order is also the suggested order for the processing flow. Single steps can be left out, if not needed (e.g. omit the analog part, if only digits are present)
+
+#### 1. ``[MakeImage]``
+
+* This steps parametrizes the taking of the image by the ESP32-CAM. Size, quality and storage for logging and debugging can be set.
+
+#### 2. ``[Alignment]``
+* Image preprocessing, including image alignment with reference images
+
+#### 3. ``[Digits]``
+
+* Neural network evaluation of a image for digits. The neural network is defined by a tflite formated file and the output is a number betwenn 0 .. 9 or NaN (if image is not unique enough)
+
+
+
+[Analog]
+
+[PostProcessing]
+
+[AutoTimer]
+
+[Ende]
+
+in the order, that is written in the 
+
+
+
+As here the ini-file parsing needed to be simplified, a slightly different syntax compared to the docker version was necessary. A detailed explanation will be given in a further version. For the beginning a very brief overview will be given below.
+
 The image processing is done in the order of the different process steps, which are the following:
 
 ### [MakeImage]

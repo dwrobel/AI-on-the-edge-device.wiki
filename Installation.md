@@ -3,17 +3,46 @@
 The installation depends on different steps:
 
 ## Hardware
-The hardware is a ESP32-CAM module with:
+#### ESP32-CAM
 
 * OV2640 camera module
 
 *  SD-Card slot 
 
-* 4 MB of additional PSIRAM. 
+* 4 MB PSRAM. 
 
-It can be easly found on the typcial internet stores, searching for ESP32-CAM for less than 10 EUR.
+It can be easily found on the typical internet stores, searching for ESP32-CAM for less than 10 EUR.
 
-For first time flashing the firmware a USB -> UART connector is needed. Upgrades than can be flashed with OTA-Updates.
+#### USB->UART interface
+
+For first time flashing the firmware a USB -> UART connector is needed. Later firmware upgrades than can be flashed via OTA.
+
+Case
+
+#### Power supply
+
+For power supply a 5V source is needed. Most easily this can be done via an USB power supply.
+
+**Attention:** in several internet forums there are problems reported, in case the ESP32-CAM is only supplied with 3.3V.
+
+#### Case
+
+A small 3D-printable example for a very small case can be found in Thingiverse here:
+
+<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/main.jpg" width="400"> 
+<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/size.png" width="400"> 
+
+
+
+### ### Wiring
+
+Beside the 5V power supply, only for the first flashing a connection to the USB-UART connector, including a short cut of GPIO0 to GND for bootloader start.
+
+A example for wiring can be found here:
+<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/wiring.png" width="600"> 
+
+
+
 
 ## Firmware flashing
 
@@ -41,4 +70,4 @@ But your ESP32 in bootloader mode and push start, then it will identify the boar
 Alternatively it can be directly flashed from the development environment - here PlatformIO. But this is rather for experienced users, as the whole development chain needs to be installed for compilation.
 
 ## SD-Card
-The Program expects a SD-Card installed with certain directory and file structure in order to work properly. For the first setup make a copy of the SD-Card [subdirectory](https://github.com/jomjol/AI-on-the-edge-device/tree/master/sd-card) to the root of the sd-card.
+The program expects a SD-Card installed with certain directory and file structure in order to work properly. For the first setup make a copy of the SD-Card [subdirectory](https://github.com/jomjol/AI-on-the-edge-device/tree/master/sd-card) to the root of the sd-card.
