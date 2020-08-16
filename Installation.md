@@ -23,10 +23,10 @@ For power supply a 5V source is needed. Most easily this can be done via an USB 
 
 #### Housing
 
-A small 3D-printable example for a very small case can be found in Thingiverse here:
+A small 3D-printable example for a very small case can be found in Thingiverse here: https://www.thingiverse.com/thing:4571627
 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/main.jpg" width="400"> 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/size.png" width="400"> 
+<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/main.jpg" width="300"> 
+<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/size.png" width="300"> 
 
 
 
