@@ -12,7 +12,14 @@ Key features:
 - OTA-Interface to update directly through the web interface
 - API for easy integration
 
+**Hardware:**
+
+<img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/main.jpg" width="300"><img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/size.png" width="300"> 
+
+
+
 **Web interface:**
+
 <img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/index.png" width="600"> 
 
 **Have fun in studying the new possibilities and ideas**
