@@ -36,23 +36,22 @@ In the following you get a short overview over the availalbe steps. This order i
 
 * Neural network evaluation of a image for digits. The neural network is defined by a tflite formated file and the output is a number betwenn 0 .. 9 or NaN (if image is not unique enough)
 
+#### 4. ``[Analog]``
+tbd
+
+#### 5. ``[PostProcessing]``
+tbd
+
+#### 6. ``[AutoTimer]``
+tbd
+
+#### 7. ``[Ende]``
+tbd
 
 
-[Analog]
-
-[PostProcessing]
-
-[AutoTimer]
-
-[Ende]
-
-in the order, that is written in the 
 
 
-
-As here the ini-file parsing needed to be simplified, a slightly different syntax compared to the docker version was necessary. A detailed explanation will be given in a further version. For the beginning a very brief overview will be given below.
-
-The image processing is done in the order of the different process steps, which are the following:
+# Detail information (to be updated)
 
 ### [MakeImage]
 ```
@@ -112,6 +111,7 @@ digit3, 394, 97, 37, 67
 
 
 ### [Analog]
+```
 [Analog]
 Model=/config/analog.tfl
 ModelInputSize 32, 32
@@ -120,6 +120,7 @@ analog1, 433, 207, 99, 99
 analog2, 378, 313, 99, 99
 analog3, 280, 356, 99, 99
 analog4, 149, 313, 99, 99
+```
 
 Same as for [digit], here only for the analog pointers
 
