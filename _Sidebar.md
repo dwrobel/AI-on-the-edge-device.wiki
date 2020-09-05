@@ -6,7 +6,7 @@
 
 
 
-[[Graphical Configuration]]
+[[Graphical_Configuration]]
 
 
 

@@ -38,13 +38,13 @@ In the following you get a short overview over the available steps. This order i
 
   
 
-**A detailed parameter description can be found [here](Configuration Parameter Details.mdd).**
+**A detailed parameter description can be found [here](Configuration Parameter Details.md).**
 
 
 
 ## Graphical configuration interface
 
-It is recommended to do the configuration of the alignment structures and ROIs through the graphical user interface. A step by step instruction can be found [here](Graphical Configuration.md)
+It is recommended to do the configuration of the alignment structures and ROIs through the graphical user interface. A step by step instruction can be found [here](Graphical_Configuration.md)
 
 
 
