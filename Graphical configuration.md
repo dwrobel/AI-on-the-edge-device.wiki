@@ -1,6 +1,6 @@
-## Graphical configuration
+# Graphical configuration
 
-**General remark:** 
+### **General remark:** 
 
 - to activate the changes, currently the device needs a restart after saving the changes.
 
@@ -10,7 +10,7 @@
 
   
 
-#### Access to the graphical user interface
+## Access to the graphical user interface
 
 The graphical configuration mode can be reached via the "Edit Configuration" button in the main menue (`/index.html`):
 
@@ -21,13 +21,9 @@ The graphical configuration mode can be reached via the "Edit Configuration" but
 
 
 
-#### Overview function
+## Overview function
 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_menue_overview.jpg" width="600" align="middle">
-
-
-
-
+* <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_menue_overview.jpg" width="600" align="middle">
 
 1. Direct edit  `config.ini` in text editor
 2. Configuration of image alignment
@@ -39,32 +35,32 @@ The graphical configuration mode can be reached via the "Edit Configuration" but
 
 
 
-##### 1. Edit Config.ini
+### 1. Edit Config.ini
 
 This is a text editor for the config.ini. Changes commited with the button on the lower left.
 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s2_edit_config.jpg" width="600" align="middle">
+* <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s2_edit_config.jpg" width="600" align="middle">
 
 
 
-##### 2a. Create Reference Image
+### 2a. Create Reference Image
 
 The reference image is the basis for the coordination of the ROIs. Therefore it is very important, to have a well aligned image, that is not rotated. 
 
 **Attention:** Updating the reference image, also means, that all alignment images and ROIs needs to be teached again. Therefore do this step only with caution.
 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s3_reference.jpg" width="400" align="middle">
+* <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s3_reference.jpg" width="400" align="middle">
 
 At first the current image is shown and no adjustment is possible. To reload the actual image push the button "Show actual Reference" (1).  To define a new reference image push the button "Create new Reference" (2). Then a raw image from the camera is loaded, the prerotation angle from the `config.ini` is applied. Then use the rough and fine adjustment to get the image straight aligned (3).
 If everything is done, you can save the result with "Update Reference Image" (4).
 
 
 
-##### 2b. Define Alignment References
+### 2b. Define Alignment References
 
 The alignment references are used to realign every taken image to the reference coordinates. Therefore two alignment structures are identified and the image is shifted and rotated according to their position with the target to be in exactly the same position as the reference image. 
 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s4_alignment.jpg" width="400" align="middle">
+* <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s4_alignment.jpg" width="400" align="middle">
 
 The alignment structures needs to be unique and have a good contrast. As this is the most calculation intensive process, only a field of view of 40x40 pixels around the original coordinates are scanned. This can be adjusted manually in the `config.ini`(Parameter: `SearchFieldX` / `SearchFieldY`).
 
@@ -77,24 +73,24 @@ To save the modified reference to the `config.ini`push finally "Save to config.i
 
 
 
-##### 3a./3b. Define ROIs for image recognition
+### 3a./3b. Define ROIs for image recognition
 
 Here the regions of interest for the digital and analog pointers are defined. As both are done identically, here as an example the digital images are shown.
 
 
 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s5_ROIs.jpg" width="400" align="middle">
+* <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s5_ROIs.jpg" width="400" align="middle">
 
 As for the reference images you can change position, size and name of the ROI in the text fields or define them via drag and drop through the mouse button. You can iterate through the defined ROIs through the drop down box in the left upper area (1).  To define new or delete ROIs use the corresponding button. **Be careful:** if you delete all ROIs, the tool will ask you to define minimum one manually in the `config.ini`. 
 The order of the ROIs correspond to the position of the digit / analog pointer in the final readout number. The order can be changed with the button "move Next" / "move Previous" (3).
 
 To save the result push "Save all to config.ini" (4).
 
-##### 4. Test the result
+### 4. Test the result
 
 Here you can go through the image processing steps by hand. Currently only the "Take Image" and "Image Alignment" steps are implemented.
 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s6_check.jpg" width="400" align="middle">
+* <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s6_check.jpg" width="400" align="middle">
 
 **Attention:** Currently you have to reboot the ESP32 to take the changes in the `config.ini` to take place.
 
