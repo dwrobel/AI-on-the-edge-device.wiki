@@ -14,6 +14,10 @@
 
 The graphical configuration mode can be reached via the "Edit Configuration" button in the main menue (`/index.html`):
 
+<div style="display: flex; justify-content: center;">
+  <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s1_access.jpg" width="600">
+</div>
+
 <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s1_access.jpg" width="600" align="middle">
 
 
