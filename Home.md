@@ -1,4 +1,4 @@
-# Welcome to the AI-on-the-edge-device wiki!
+# Welcome to the AI-on-the-edge-device!
 
 Artificial intelligence based systems have been established in our every days live. Just think of speech or image recognition. Most of the systems relay on either powerful processors or a direct connection to the cloud for doing the calculations up there. With the increasing power of modern processors the AI systems are coming closer to the end user - which is usually called **edge computing**.
 Here this edge computing is brought into a practical oriented example, where a AI network is implemented on a ESP32 device so: **AI on the edge**.
@@ -8,19 +8,30 @@ Key features:
 - Inline Image processing (feature detection, alignment, ROI extraction)
 - **Small** and **cheap** device (3x4.5x2 cm³, < 10 EUR)
 - camera and illumination integrated
-- Web surface to administrate and controll
+- Web surface to administrate and control
 - OTA-Interface to update directly through the web interface
 - API for easy integration
 
-**Hardware:**
+#### Idea:
 
-<img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/main.jpg" width="300"><img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/size.png" width="300"> 
+<img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/idea.jpg" width="600"> 
+
+
+#### Hardware:
+
+<img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/watermeter_all.jpg" width="200"><img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/main.jpg" width="200"><img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/size.png" width="200"> 
 
 
 
-**Web interface:**
+#### Web interface:
 
-<img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/index.png" width="600"> 
+<img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/watermeter.jpg" width="600"> 
+
+#### Configuration Interface
+
+<img src="https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/master/images/edit_reference.jpg" width="600"> 
+
+
 
 **Have fun in studying the new possibilities and ideas**
 
@@ -30,7 +41,7 @@ This all is integrated in an easy to do setup and use environment, taking care f
 
 The task to be demonstrated here is a automated readout of an analog water meter. The water consumption is to be recorded within a house automatization and the water meter is totally analog without any electronic interface. Therefore the task is solved by taking regularly an image of the water meter and digitize the reading.
 
-There are two types of CNN implemented, a classification network for reading the digital numbers and a single output network for digitalise the analog pointers for the sub digit readings.
+There are two types of CNN implemented, a classification network for reading the digital numbers and a single output network for digitalize the analog pointers for the sub digit readings.
 
 This project is a evolution of the [water-meter-system-complete](https://github.com/jomjol/water-meter-system-complete), which uses ESP32-CAM just for taking the image and a 1GB-Docker image to run the neural networks backbone. Here everything is integrated in an ESP32-CAM module with 8MB of RAM and a SD-Card as data storage.
 
@@ -40,8 +51,9 @@ This systems implements several functions:
 
 * water meter readout
 * picture provider
-* fileserver
+* file server
 * OTA functionality
+* graphical configuration manager
 * web server
 
 The details can be found here: [[Integrated Functions]]
