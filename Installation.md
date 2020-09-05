@@ -25,8 +25,7 @@ For power supply a 5V source is needed. Most easily this can be done via an USB 
 
 A small 3D-printable example for a very small case can be found in Thingiverse here: https://www.thingiverse.com/thing:4571627
 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/main.jpg" width="300"> 
-<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/size.png" width="300"> 
+<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/main.jpg" width="300"><img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/size.png" width="300"> 
 
 
 
@@ -68,3 +67,18 @@ Alternatively it can be directly flashed from the development environment - here
 
 ## SD-Card
 The program expects a SD-Card installed with certain directory and file structure in order to work properly. For the first setup make a copy of the SD-Card [subdirectory](https://github.com/jomjol/AI-on-the-edge-device/tree/master/sd-card) to the root of the sd-card.
+
+
+
+## WLan
+
+The access to the WLan is configured in the "wlan.ini" directly on the root directory of the sd-card. Just write the corresponding SSID and password before the startup of the ESP32. This file is hidden from external access (e.g. via Filemanager) to protect the password.
+
+After power on the connection status is indicated by 3x blinking of the red on board LED.
+
+WLan-Status indication:
+
+* fast blinking (< 1 second): connection still pending
+* slow blinking (1 second on/off): WLan connection established
+
+It is normal, that at first one or two times a pending connection is indicated.
