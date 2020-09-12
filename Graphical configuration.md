@@ -51,7 +51,8 @@ The reference image is the basis for the coordination of the ROIs. Therefore it 
 
 * <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s3_reference.jpg" width="400" align="middle">
 
-At first the current image is shown and no adjustment is possible. To reload the actual image push the button "Show actual Reference" (1).  To define a new reference image push the button "Create new Reference" (2). Then a raw image from the camera is loaded, the prerotation angle from the `config.ini` is applied. Then use the rough and fine adjustment to get the image straight aligned (3).
+At first the current image is shown and no adjustment is possible. To reload the actual image push the button "Show actual Reference" (1).  To define a new reference image push the button "Create new Reference" (2).
+Then the last taken raw image from the camera is loaded. If you want to update this, you can push the button "Make new raw image (raw.jpg)". If you need to mirror your image (e.g. mirror before camera) you can do this by selecting "mirror image". After loading the mirroring (in case checked) and the prerotation angle from the `config.ini` are applied. Then use the rough and fine adjustment to get the image straight aligned (3).
 If everything is done, you can save the result with "Update Reference Image" (4).
 
 

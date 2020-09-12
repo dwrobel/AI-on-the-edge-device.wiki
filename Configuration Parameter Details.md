@@ -24,7 +24,8 @@ ImageSize = VGA
 
 ```
 [Alignment]
-InitalRotate=180
+InitialMirror = True
+InitialRotate = 180
 /config/ref0.jpg 98, 257
 /config/ref1.jpg 449, 116
 SearchFieldX = 20
@@ -33,7 +34,8 @@ SearchFieldY = 20
 
 | Parameter                | Meaning                                                      | Options/Examples                      |
 | ------------------------ | ------------------------------------------------------------ | ------------------------------------- |
-| InitalRotate             | Initial rotation of image before alignment in degree (1...359) |                                       |
+| InitialMirror            | Option for initially mirroring the image on the original x-axis | (optional parameter)                  |
+| InitialRotate            | Initial rotation of image before alignment in degree (1...359) | (optional parameter)                  |
 | /config/refx.jpg 98, 257 | Link to reference image and corresponding target coordinates | file link is relative to sd-card root |
 | SearchFieldX/Y           | Search field size in X/Y for finding the reference images [pixel] |                                       |
 
@@ -94,7 +96,7 @@ Here the post processing and consistency check for the readout can be adjusted
 | PreValueAgeStartup | Max age of PreValue after a reboot (downtime)                |                  |
 | AllowNegativeRates | Allow decrease of the readout value                          |                  |
 | MaxRateValue       | Maximum chance rate from one to the next readout             |                  |
-| ErrorMessage       | Show errormessages                                           |                  |
+| ErrorMessage       | Show error messages                                          |                  |
 
 
 ### [AutoTimer]
@@ -112,7 +114,7 @@ This paragraph is used to automatically trigger the periodic automated readout.
 | Parameter | Meaning                                         | Options/Examples                                             |
 | --------- | ----------------------------------------------- | ------------------------------------------------------------ |
 | AutoStart | Automatically trigger the readout after startup |                                                              |
-| Intervall | Readout intervall in minutes                    | Values smaller than 2 minutes do not make sense, as this is the time for one detection |
+| Intervall | Readout interval in minutes                     | Values smaller than 2 minutes do not make sense, as this is the time for one detection |
 
 
 
