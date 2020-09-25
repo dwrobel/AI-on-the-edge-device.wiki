@@ -86,17 +86,19 @@ PreValueAgeStartup = 30
 AllowNegativeRates = False
 MaxRateValue = 0.1
 ErrorMessage = True
+DecimalShift = 1
 ```
 
 Here the post processing and consistency check for the readout can be adjusted
 
-| Parameter          | Meaning                                                      | Options/Examples |
-| ------------------ | ------------------------------------------------------------ | ---------------- |
-| PreValueUse        | Use the previous value for consistency check and substitution for NaN (True / False) |                  |
-| PreValueAgeStartup | Max age of PreValue after a reboot (downtime)                |                  |
-| AllowNegativeRates | Allow decrease of the readout value                          |                  |
-| MaxRateValue       | Maximum chance rate from one to the next readout             |                  |
-| ErrorMessage       | Show error messages                                          |                  |
+| Parameter          | Meaning                                                      | Options/Examples                                             |
+| ------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| PreValueUse        | Use the previous value for consistency check and substitution for NaN (True / False) |                                                              |
+| PreValueAgeStartup | Max age of PreValue after a reboot (downtime)                |                                                              |
+| AllowNegativeRates | Allow decrease of the readout value                          |                                                              |
+| MaxRateValue       | Maximum chance rate from one to the next readout             |                                                              |
+| ErrorMessage       | Show error messages                                          |                                                              |
+| DecimalShift       | Shifting of the decimal separator from the default position between digital and analog. | DecimalShift = 2: 123.456 --> 12345.6<br />DecimalShift = -1: 123.456 --> 12.3456<br/> |
 
 
 ### [AutoTimer]
