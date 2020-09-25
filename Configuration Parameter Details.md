@@ -116,6 +116,23 @@ This paragraph is used to automatically trigger the periodic automated readout.
 | AutoStart | Automatically trigger the readout after startup |                                                              |
 | Intervall | Readout interval in minutes                     | Values smaller than 2 minutes do not make sense, as this is the time for one detection |
 
+### [Debug]
+
+```
+[Debug]
+Logfile = true
+```
+
+This paragraph is used to switch on an extended logging. It is optional and by default only a minimum logging is enabled.
+**Attention:** in case of extended logging the size of the log file (`/log.txt`, `/alignment.txt`) might increase rapidly, therefore manually deletion from time to time is recommended
+
+
+
+| Parameter | Meaning                                            | Options/Examples               |
+| --------- | -------------------------------------------------- | ------------------------------ |
+| Logfile   | Turn on (true) or off (false) the extended logging | parameter and section optional |
+
+
 
 
 ### [Ende]

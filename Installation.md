@@ -78,7 +78,7 @@ After power on the connection status is indicated by 3x blinking of the red on b
 
 WLan-Status indication:
 
-* fast blinking (< 1 second): connection still pending
-* slow blinking (1 second on/off): WLan connection established
+* **5 x** fast blinking (< 1 second): connection still pending
+* **3 x** slow blinking (1 second on/off): WLan connection established
 
 It is normal, that at first one or two times a pending connection is indicated.
