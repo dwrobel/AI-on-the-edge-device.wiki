@@ -103,7 +103,7 @@ digit5, 445, 115, 28, 51
 In the old configuration this was coded in the html-string for the image source:
 ###### Old:
 ```
-URLImageSource=http://192.168.10.130/capture_with_flashlight?quality=5&size=VGA
+URLImageSource=http://IP-ADRESS/capture_with_flashlight?quality=5&size=VGA
 ```
 
 Default was Quality=5 and VGA.
