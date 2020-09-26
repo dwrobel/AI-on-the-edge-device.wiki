@@ -42,6 +42,26 @@ A example for wiring can be found here:
 
 ## Firmware flashing
 
+There are serveral options to flash the firmware. Here two are described
+
+### 1. Using esptool in python directly
+
+For this you need a python environment (e.g. Anaconda in Win10). 
+Here you need to install the esptool:
+
+```
+pip install esptool
+```
+Then connect the ESP32 with the USB-UART connector to the system, put it in bootmode and with the following command you can erase the flash and flash bootloader, partitions and firmware in two steps:
+
+```
+esptool erase_flash
+esptool write_flash 0x01000 bootloader.bin 0x08000 partitions.bin 0x10000 firmware.bin
+```
+Maybe you need to specify the COM-port if it is not detected by default.
+
+### 2. Using the Flash Tool from Espressif
+
 The flashing of the firmware can be done  with the "Flash Download Tool" from espressif, that can found [here](https://www.espressif.com/en/support/download/other-tools) 
 
 The firmware for the ESP32 consists of 3 parts and can be found [here](https://github.com/jomjol/AI-on-the-edge-device/tree/master/firmware).
