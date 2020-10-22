@@ -42,7 +42,7 @@ In the following you get a short overview over the available steps. This order i
 
   
 
-**A detailed parameter description can be found here: [[Configuration Parameter Details.md]].**
+**A detailed parameter description can be found here: [[Configuration Parameter Details]].**
 
 
 
