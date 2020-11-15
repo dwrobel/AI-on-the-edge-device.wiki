@@ -36,8 +36,10 @@ In the following you get a short overview over the available steps. This order i
 #### 6. ``[AutoTimer]``
 - Configuration of the automated flow start at the start up of the ESP32. 
 
+#### 7. ``[Debug]``
+- Configuration for debugging details
 
-#### 7. ``[Ende]``
+#### 8. ``[Ende]``
 - No meaning, just an additional indication, that the configuration is finished.
 
   
