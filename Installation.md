@@ -17,7 +17,7 @@ For first time flashing the firmware a USB -> UART connector is needed. Later fi
 
 #### Power supply
 
-For power supply a 5V source is needed. Most easily this can be done via an USB power supply.
+For power supply a 5V source is needed. Most easily this can be done via an USB power supply. The power supply should support minimum 500mA. For buffering current peaks some users reported to use a large elco condensator .
 
 **Attention:** in several internet forums there are problems reported, in case the ESP32-CAM is only supplied with 3.3V.
 

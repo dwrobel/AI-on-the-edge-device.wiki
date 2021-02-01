@@ -55,6 +55,8 @@ At first the current image is shown and no adjustment is possible. To reload the
 Then the last taken raw image from the camera is loaded. If you want to update this, you can push the button "Make new raw image (raw.jpg)". If you need to mirror your image (e.g. mirror before camera) you can do this by selecting "mirror image". After loading the mirroring (in case checked) and the prerotation angle from the `config.ini` are applied. Then use the rough and fine adjustment to get the image straight aligned (3).
 If everything is done, you can save the result with "Update Reference Image" (4).
 
+If you have problems with reflections, you can turn the camera in a positions, where the reflection is at a position, where no important information is. To reduce the intensity of the reflection you can also a peace of felt ("Filz") as diffusior at the LED. 
+
 
 
 ### 2b. Define Alignment References
