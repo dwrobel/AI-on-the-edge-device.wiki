@@ -88,7 +88,7 @@ Alternatively it can be directly flashed from the development environment - here
 ## SD-Card
 The program expects a SD-Card installed with certain directory and file structure in order to work properly. For the first setup make a copy of the SD-Card [subdirectory](https://github.com/jomjol/AI-on-the-edge-device/tree/master/sd-card) to the root of the sd-card.
 
-
+**Attention**: ESP32 only supports SD-Cards up to 16 GB and formatted with FAT32 - **32 GB or 64 GB cards will not work!**
 
 ## WLan
 
