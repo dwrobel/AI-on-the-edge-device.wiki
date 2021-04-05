@@ -93,7 +93,12 @@ Alternatively it can be directly flashed from the development environment - here
 ## SD-Card
 The program expects a SD-Card installed with certain directory and file structure in order to work properly. For the first setup make a copy of the SD-Card [subdirectory](https://github.com/jomjol/AI-on-the-edge-device/tree/master/sd-card) to the root of the sd-card.
 
-**Attention**: ESP32 only supports SD-Cards up to 16 GB and formatted with FAT32 - **32 GB or 64 GB cards will not work!**
+**Attention**: 
+
+- Due to the limited availability of GPIOs (OV2640, Flash-Light, PSRAM & SD-Card) the communication mode to the SD card is limited to 1-line SD-Mode. It showed up, that this results in problems with very large SD-Cards (64GB, sometimes 32 GB) and some no name low cost SD-cards.
+
+**The ESP32 indicates problems with the SD card during startup with a fast not ending blinking. **
+**In this case, please try another SD card.** 
 
 ## WLan
 
