@@ -9,17 +9,17 @@ This is about image recognition and digitalization, done totally on a cheap ESP3
 
 This all is integrated in an easy to do setup and use environment, taking care for all the background processing and handling, including regular job scheduler. The user interface is an integrated web server, that can be easily adjusted an offers the data as an API in different options.
 
-The task to be demonstrated here is a automated readout of an analog water meter. The water consumption is to be recorded within a house automatisation and the water meter is totally analog without any electronic interface. Therefore the task is solved by taking regulary an image of the water meter and digitalize the reading.
+The task to be demonstrated here is an automated readout of an analog water meter. The water consumption is to be recorded within a house automatization and the water meter is totally analog without any electronic interface. Therefore the task is solved by taking regularly an image of the water meter and digitize the reading.
 
-There are two types of CNN implemented, a classification network for reading the digital numbers and a single output network for digitalise the analog pointers for the sub digit readings.
+There are two types of CNN implemented, a classification network for reading the digital numbers and a single output network for digitize the analog pointers for the sub digit readings.
 
-This project is a evolution of the [water-meter-system-complete](https://github.com/jomjol/water-meter-system-complete), which uses ESP32-CAM just for taking the image and a 1GB-Docker image to run the neural networks backbone. Here everything is integrated in an ESP32-CAM module with 8MB of RAM and a SD-Card as data storage.
+This project is a evolution of the [water-meter-system-complete](https://github.com/jomjol/water-meter-system-complete), which uses ESP32-CAM just for taking the image and a 1GB-Docker image to run the neural networks backbone. Here everything is integrated in an ESP32-CAM module with 4MB of SDRAM and a SD-Card as data storage.
 
 
 
 This systems implements several functions: 
 
-* water meter readout
+* (water) meter readout - it can handle also dual meters with two or even more readings
 * picture provider
 * fileserver
 * OTA functionality
