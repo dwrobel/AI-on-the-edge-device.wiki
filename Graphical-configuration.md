@@ -84,16 +84,18 @@ Here the regions of interest for the digital and analog pointers are defined. As
 
 * <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s5_ROIs.jpg" width="400" align="middle">
 
-As for the reference images you can change position, size and name of the ROI in the text fields or define them via drag and drop through the mouse button. You can iterate through the defined ROIs through the drop down box in the left upper area (1).  To define new or delete ROIs use the corresponding button. **Be careful:** if you delete all ROIs, the tool will ask you to define minimum one manually in the `config.ini`. 
+
+
+First of all you can define more than one number, for example in a dual meter counter. This can be done with defining a "Number" (1).  Analog and digital ROIs belonging to the same "Number" are considered to be part of the same counter.
+
+As for the reference images you can change position, size and name of the ROI in the text fields or define them via drag and drop through the mouse button. You can iterate through the defined ROIs through the drop down box in the left upper area (2).  To define new or delete ROIs use the corresponding button. **Be careful:** if you delete all ROIs, the tool will ask you to define minimum one manually in the `config.ini`. 
 The order of the ROIs correspond to the position of the digit / analog pointer in the final readout number. The order can be changed with the button "move Next" / "move Previous" (3).
 
 To save the result push "Save all to config.ini" (4).
 
-### 4. Test the result
 
-Here you can go through the image processing steps by hand. Currently only the "Take Image" and "Image Alignment" steps are implemented.
 
-* <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s6_check.jpg" width="400" align="middle">
+
 
 **Attention:** Currently you have to reboot the ESP32 to take the changes in the `config.ini` to take place.
 

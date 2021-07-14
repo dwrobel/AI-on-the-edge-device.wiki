@@ -32,14 +32,18 @@ In the following you get a short overview over the available steps. This order i
 #### 5. ``[PostProcessing]``
 - Summarized the individually converted pictures to the overall result. It also implements some error corrections and consistency checks to filter wrong reading.
 
+#### 6. ``[MQTT]``
 
-#### 6. ``[AutoTimer]``
+  - Transfer of the readings to a MQTT server.
+
+
+#### 7. ``[AutoTimer]``
 - Configuration of the automated flow start at the start up of the ESP32. 
 
-#### 7. ``[Debug]``
+#### 8. ``[Debug]``
 - Configuration for debugging details
 
-#### 8. ``[Ende]``
+#### 9. ``[Ende]``
 - No meaning, just an additional indication, that the configuration is finished.
 
   
