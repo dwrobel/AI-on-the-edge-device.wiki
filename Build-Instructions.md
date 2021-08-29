@@ -4,7 +4,7 @@
 - Download and install VS Code
   - https://code.visualstudio.com/Download
 - Install the VS Code platform io plugin
-  - <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/platformio_plugin.jpg" width="300" align="middle">
+  - <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/platformio_plugin.jpg" width="200" align="middle">
   - Check for error messages, maybe you need to manually add some python libraries
     - e.g. in my Ubuntu a python3-env was missing: `sudo apt-get install python3-venv`
 - git clone this project
@@ -15,7 +15,7 @@
 - make sure you are in the `code` directory
 - To build, type  `platformio run --environment esp32cam`
   - or use the graphical interface:
-    <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/platformio_build.jpg" width="300" align="middle">
+    <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/platformio_build.jpg" width="200" align="middle">
   - the build artifacts are stored in  `code/.pio/build/esp32cam/`
 - Connect the device and type `pio device monitor`. There you will see your device and can copy the name to the next instruction
 - Add `upload_port = you_device_port` to the `platformio.ini` file
