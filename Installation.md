@@ -44,6 +44,10 @@ A example for wiring can be found here:
 
 
 
+It is also possible to use external LEDs for the illumination instead of the internal flash LED. This is described here: [[External-LED]]
+
+
+
 
 ## Firmware flashing
 
