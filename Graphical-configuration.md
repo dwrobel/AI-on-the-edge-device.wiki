@@ -91,6 +91,18 @@ First of all you can define more than one number, for example in a dual meter co
 As for the reference images you can change position, size and name of the ROI in the text fields or define them via drag and drop through the mouse button. You can iterate through the defined ROIs through the drop down box in the left upper area (2).  To define new or delete ROIs use the corresponding button. **Be careful:** if you delete all ROIs, the tool will ask you to define minimum one manually in the `config.ini`. 
 The order of the ROIs correspond to the position of the digit / analog pointer in the final readout number. The order can be changed with the button "move Next" / "move Previous" (3).
 
+In order to have a good recognition, the active ROI has two rectangles for alignment:
+
+<img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/config_s5_ROIs_details.jpg" align="middle">
+
+* The outer rectangle is the final size of the ROI
+* More important is the inner smaller rectangle. This should tightly fit around the number itself in x- and in y-dimension. Maybe you need to unlock the aspect ratio to change x- and y-size independendly
+* The line in the middle should go through the middle of the  number (in case it is not  moving in or out)
+
+
+
+
+
 To save the result push "Save all to config.ini" (4).
 
 
