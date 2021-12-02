@@ -14,6 +14,8 @@
 
 [[Update]]
 
+[[Error Debugging]]
+
 
 
 ### Neural Network Background
