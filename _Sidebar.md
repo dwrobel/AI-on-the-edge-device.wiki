@@ -9,8 +9,7 @@
 [[Graphical Configuration]]
 
 
-
-[[FAQs.md]] 
+[[FAQs]] 
 
 
 
