@@ -10,7 +10,7 @@ There are several reasons for the reboot:
 * Wrong configuration, missing configuration files
 * Unstable hardware 
 
-There is a dedicated Wiki page about this: [[Frequent Reboots.md]]
+There is a dedicated Wiki page about this: [[Frequent Reboots]]
 
 
 
