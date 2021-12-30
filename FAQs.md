@@ -8,7 +8,7 @@ There are several reasons for the reboot:
 
 * Frequent HTML requests
 * Wrong configuration, missing configuration files
-* Unstable hardware 
+* Unstable hardware - see [[Hardware Compatibility]]
 
 There is a dedicated Wiki page about this: [[Frequent Reboots]]
 
