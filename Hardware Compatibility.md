@@ -14,10 +14,11 @@ There are different versions especially of the ESP32-CAM module and the camera a
 
 #### PSRAM
 
-| Labeling on PSRAM module                       | Image | Status   |
-| ---------------------------------------------- | ----- | -------- |
-| IPUS<br/>IPS640LS0<br/>1815XBGN                |       | **okay** |
-| AP MEMORY<br/>6404L-3SOR<br/>1040H<br/>110089G |       | **okay** |
+| Labeling on PSRAM module                       | Image | Status                    |
+| ---------------------------------------------- | ----- | ------------------------- |
+| IPUS<br/>IPS640LS0<br/>1815XBGN                |       | **okay**                  |
+| AP MEMORY<br/>6404L-3SOR<br/>1040H<br/>110089G |       | **okay**                  |
+| ESP PSRAM16M 302020<br/>                       |       | **NOT OK**<br />2MB only! |
 
 
 
