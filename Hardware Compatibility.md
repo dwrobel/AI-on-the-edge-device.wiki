@@ -24,9 +24,11 @@ There are different versions especially of the ESP32-CAM module and the camera a
 
 #### OV2640 - Camera
 
-| Labeling on Flex-Connector | Image | Status       |
-| -------------------------- | ----- | ------------ |
-| TY-OV2<br/>640-V2.0        |       | **okay**     |
-| DCX-OV2<br/>640-V2         |       | **okay**     |
-| DC-26<br/>40-V3            |       | **NOT OKAY** |
+The experience with the camera only is based on single modules. It is well possible, that this module had a damage overall and other modules of the same type will work. Give it a try and report to me!
+
+| Labeling on Flex-Connector | Image | Status                            |
+| -------------------------- | ----- | --------------------------------- |
+| TY-OV2<br/>640-V2.0        |       | **okay**                          |
+| DCX-OV2<br/>640-V2         |       | **okay**                          |
+| DC-26<br/>40-V3            |       | **okay**: 1x<br/>**NOT OKAY:** 1x |
 
