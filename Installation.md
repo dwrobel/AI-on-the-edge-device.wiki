@@ -101,6 +101,7 @@ The program expects a SD-Card installed with certain directory and file structur
 
 - Due to the limited availability of GPIOs (OV2640, Flash-Light, PSRAM & SD-Card) the communication mode to the SD card is limited to 1-line SD-Mode. It showed up, that this results in problems with very large SD-Cards (64GB, sometimes 32 GB) and some no name low cost SD-cards.
 - There must be no partition table on the SD-card (no GPT, but only MBR for the single partition)
+- Following setting are necessary for formating the SD-card: **SINGLE PARTITION, MBR, FAT32 - 32K.  NOT exFAT**
 
 **The ESP32 indicates problems with the SD card during startup with a fast not ending blinking. **
 **In this case, please try another SD card.** 
