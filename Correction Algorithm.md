@@ -38,6 +38,8 @@ For example: 16.6 --> 16.7 --> 1N.8 --> **17.9** corrected to 16.9 --> 17.0 --> 
 
 As you can see, the 17.9 is a false reading as the 7 is assumed to be already readable, although the subdigit has not crossed the zero. In this case the CheckDigitIncreaseConsistency algorithm will correct this to 16.9
 
+A detailed description of the algorithm can be found below (not yet ready!)
+
 ##### Negative Rate allowed
 
 Most of the meters only have increasing numbers and do not count backwards. Therefore a negative rate (= negative change compared to the PreValue) is surely a false value. This can be checked an flagged as false reading
@@ -53,10 +55,18 @@ Here the maximum change from one to the next reading can be limited. If a false 
 
 
 
-#### Flow overview
+#### Flow Chart
 
 [[/images/correct_algo_1.jpg]]
 
 [[/images/correct_algo_2.jpg]]
 
 [[/images/correct_algo_3.jpg]]
+
+
+
+
+
+## CheckDigitIncreaseConsistency Algorithm
+
+tbd
