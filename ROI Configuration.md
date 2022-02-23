@@ -54,7 +54,11 @@ The neural network configuration is stored in the TensorFlow Lite format as `fil
 In order to incorporate new digits a training set of images is required. The training images needs to be collected in the final setup with the help of the log settings. Enable the logging of the images in the `config.ini`. 
 Now wait, until you have an image of each digit of every type on the SD card. Ideally take out the SD card and search for two to three image of each digit (**not more! :-)**). The format can be jpg, bmp or png.
 
-The expected reading of the image needs to be stored in the first digit of the filename.
+To gather the images please use the internal log mechanism. It can be activated in the configuration:
+
+[[/images/enable_log_image.jpg]]
+
+The expected reading of the image needs to be stored in the first digit of the filename. Wrongly named images need to be corrected with the right number.
 
 | Name            | Image                       |
 | --------------- | --------------------------- |
