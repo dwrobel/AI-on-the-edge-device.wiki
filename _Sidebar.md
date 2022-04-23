@@ -29,6 +29,9 @@ Technical Background
 
 
 ### Neural Network Background
+
+[[Neural Network Types]]
+
 (link to other git-hub pages)
 
 * Digits
