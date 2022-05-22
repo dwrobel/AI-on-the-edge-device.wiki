@@ -30,5 +30,5 @@ The experience with the camera only is based on single modules. It is well possi
 | -------------------------- | ----- | --------------------------------- |
 | TY-OV2<br/>640-V2.0        |       | **okay**                          |
 | DCX-OV2<br/>640-V2         |       | **okay**                          |
-| DC-26<br/>40-V3            |       | **okay**: 1x<br/>**NOT OKAY:** 1x |
+| DC-26<br/>40-V3            |       | **okay**: 2x<br/>**NOT OKAY:** 1x |
 
