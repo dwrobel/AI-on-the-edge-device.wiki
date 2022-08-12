@@ -1,16 +1,49 @@
 # Neural Networks
 
-This section is describing the different types of neural networks, that are used with the AI-on-the-edge approach and gives an introduction on how and where to use them. There are 3 different types: analog pointers, digital digits and and hybrid digits (digits with subdigit information).
+This section is describing the different types of neural networks, that are used with the AI-on-the-edge approach and gives an introduction on how and where to use them. 
+
+There are **two types of input**:
+
+* digits with rolling number (top town)
+
+* analog pointers (clockwise rotating pointer) 
+
+There are two types of neural networks:
+
+* *classification networks* with discrete output neurons for each result class:
+  * 11 classes for digits (0, 1, ... 8, 9 + "Not-A-Number")
+  * 100 classes for digits or analog pointers (0.1, 0.2, 0.3, ... , 9.7, 9.8, 9.9)
+* *continuous output networks* with a continuous output in the interval [0, 10[
+
+The firmware can detect by the output structure, which kind of network to choose.
+
+
 
 ### Naming convention
 
-TYP_versioning_sX
+|                                             | Classification<br />11 classes<br />0, 1, ... 9 + "N" | Classification<br />100 classes<br />0.0, 0.1, ... 9.9 | Continuous<br />Intervall<br />[0, 1[ |
+| ------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------ | ------------------------------------- |
+| Digits [[/images/0_arbitrary.jpg]]          | **dig-class11_**XXX.tflite                            | **dig-class100_**XXX.tflite                            | **dig-cont_**XXX.tflite               |
+| Analog Pointers  [[/images/examp-ana7.jpg]] |                                                       | **ana-class100_**XXX.tflite                            | **ana-cont_**XXX.tflite               |
 
-* TYP = Type (see below: ana, dig, dhy)
+XXX contains the versioning and a parameter for different sizes with the following naming:
+
+XXX = versioning_sY
 
 * versioning = version or in newer networks the training data
 
-* X = Neural network size (typically s1, s2, ..., s4). Whereas s1 is the maximum sized neural network and s4 is the smallest.
+* Y = Neural network size (typically s1, s2, ..., s4). Whereas s1 is the maximum sized neural network and s4 is the smallest.
+
+Optional the naming ends with an "_q" to signal, that the tflite file has been quantized (size reduction with minimum accuracy loss).
+
+Example: `dig-class11_1410_s2_q.tflite`
+
+* Classification network for digits with 11 classes (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, N)
+* Version 1410 = 14.1.0
+* s2 = Size 2 (Medium)
+* q = Quantized Version
+
+
 
 ## 1. Analog Pointer
 
