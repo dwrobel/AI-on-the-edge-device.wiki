@@ -21,10 +21,10 @@ The firmware can detect by the output structure, which kind of network to choose
 
 ### Naming convention
 
-|                                                       | Classification<br />11 classes<br />0, 1, ... 9 + "N" | Classification<br />100 classes<br />0.0, 0.1, ... 9.9 | Continuous<br />Intervall<br />[0, 1[ |
-| ----------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------ | ------------------------------------- |
-| **Digits** <br />[[/images/0_arbitrary.jpg]]          | **dig-class11**_XXX.tflite                            | dig-class100_XXX.tflite                                | dig-cont_XXX.tflite                   |
-| **Analog Pointers**  <br />[[/images/examp-ana7.jpg]] |                                                       | ana-class100_XXX.tflite                                | ana-cont_XXX.tflite                   |
+|                                                       | Classification<br />11 classes<br />0, 1, ... 9 + "N" | Classification<br />100 classes<br />0.0, 0.1, ... 9.9 | Continuous<br />Intervall<br />[0, 10[ |
+| ----------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------ | -------------------------------------- |
+| **Digits** <br />[[/images/0_arbitrary.jpg]]          | **dig-class11**_XXX.tflite                            | **dig-class100**_XXX.tflite                            | **dig-cont**_XXX.tflite                |
+| **Analog Pointers**  <br />[[/images/examp-ana7.jpg]] |                                                       | **ana-class100**_XXX.tflite                            | **ana-cont**_XXX.tflite                |
 
 XXX contains the versioning and a parameter for different sizes with the following naming:
 
