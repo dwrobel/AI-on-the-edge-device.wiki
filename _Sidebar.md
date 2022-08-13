@@ -4,17 +4,17 @@
 
 [[Configuration]]
 
-
-
 [[Graphical Configuration]]
 
 [[ROI Configuration]]
+
+[[Neural Network Types]]
 
 [[FAQs]] 
 
 
 
-Technical Background
+<u>Technical Background:</u>
 
 [[Correction Algorithm]]
 

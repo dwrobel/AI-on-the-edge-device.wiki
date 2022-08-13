@@ -1,5 +1,3 @@
-# Neural Networks
-
 This section is describing the different types of neural networks, that are used with the AI-on-the-edge approach and gives an introduction on how and where to use them. 
 
 
@@ -117,12 +115,11 @@ The digit type is a classical classification network, with 11 classes representi
 
 ##### Types of counters trained:
 
-|                            |                            |                            |                            |
-| -------------------------- | -------------------------- | -------------------------- | -------------------------- |
-| [[/images/dig-class11/examp-dig1.jpg]] | [[/images/dig-class11/examp-dig2.jpg]] | [[/images/dig-class11/examp-dig3.jpg]] | [[/images/dig-class11/examp-dig4.jpg]] |
-| [[/images/dig-class11/examp-dig5.jpg]] | [[/images/dig-class11/examp-dig6.jpg]] | [[/images/dig-class11/examp-dig7.jpg]] | [[/images/dig-class11/examp-dig8.jpg]] |
-| [[/images/dig-class11/examp-dig9.jpg]] | [[/images/dig-class11/examp-dig10.jpg]] | [[/images/dig-class11/examp-dig11.jpg]] | [[/images/dig-class11/examp-dig12.jpg]] |
-| [[/images/dig-class11/examp-dig13.jpg]] |  |  |  |
+|                            |                            |                            |                            |                            |                            |                            |
+| -------------------------- | -------------------------- | -------------------------- | -------------------------- | -------------------------- | -------------------------- | -------------------------- |
+| [[/images/dig-class11/examp-dig1.jpg]] | [[/images/dig-class11/examp-dig2.jpg]] | [[/images/dig-class11/examp-dig3.jpg]] | [[/images/dig-class11/examp-dig4.jpg]] | [[/images/dig-class11/examp-dig13.jpg]] | [[/images/dig-class11/examp-dig12.jpg]] | [[/images/dig-class11/examp-dig9.jpg]] |
+| [[/images/dig-class11/examp-dig5.jpg]] | [[/images/dig-class11/examp-dig6.jpg]] | [[/images/dig-class11/examp-dig7.jpg]] | [[/images/dig-class11/examp-dig8.jpg]] | [[/images/dig-class11/examp-dig11.jpg]] | [[/images/dig-class11/examp-dig10.jpg]] |  |
+|                                        |                                        |                                        |  |  |  |  |
 
 
 ##### Training data needs
