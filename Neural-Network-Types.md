@@ -86,10 +86,10 @@ There are two types of network structure, currently both are supported. The "cla
 
 #### Types of counters trained:
 
-|                            |                            |                            |                            |
-| -------------------------- | -------------------------- | -------------------------- | -------------------------- |
-| [[/images/examp-ana1.jpg]] | [[/images/examp-ana2.jpg]] | [[/images/examp-ana3.jpg]] | [[/images/examp-ana4.jpg]] |
-| [[/images/examp-ana5.jpg]] | [[/images/examp-ana6.jpg]] | [[/images/examp-ana7.jpg]] |                            |
+|                                     |                            |                            |                            |
+| ----------------------------------- | -------------------------- | -------------------------- | -------------------------- |
+| [[/images/dig-cont/examp-ana1.jpg]] | [[/images/examp-ana2.jpg]] | [[/images/examp-ana3.jpg]] | [[/images/examp-ana4.jpg]] |
+| [[/images/examp-ana5.jpg]]          | [[/images/examp-ana6.jpg]] | [[/images/examp-ana7.jpg]] |                            |
 
 #### Training data needs
 
@@ -124,10 +124,10 @@ The digit type is a classical classification network, with 11 classes representi
 
 |                            |                            |                            |                            |
 | -------------------------- | -------------------------- | -------------------------- | -------------------------- |
-| [[/images/examp-dig1.jpg]] | [[/images/examp-dig2.jpg]] | [[/images/examp-dig3.jpg]] | [[/images/examp-dig4.jpg]] |
-| [[/images/examp-dig5.jpg]] | [[/images/examp-dig6.jpg]] | [[/images/examp-dig7.jpg]] | [[/images/examp-dig8.jpg]] |
-| [[/images/examp-dig9.jpg]] | [[/images/examp-dig10.jpg]] | [[/images/examp-dig11.jpg]] | [[/images/examp-dig12.jpg]] |
-| [[/images/examp-dig13.jpg]] |  |  |  |
+| [[/images/examp-dig1.jpg]] | [[/images/dig-cont/examp-dig2.jpg]] | [[/images/dig-cont/examp-dig3.jpg]] | [[/images/dig-cont/examp-dig4.jpg]] |
+| [[/images/dig-cont/examp-dig5.jpg]] | [[/images/dig-cont/examp-dig6.jpg]] | [[/images/dig-cont/examp-dig7.jpg]] | [[/images/dig-cont/examp-dig8.jpg]] |
+| [[/images/dig-cont/examp-dig9.jpg]] | [[/images/dig-cont/examp-dig10.jpg]] | [[/images/dig-cont/examp-dig11.jpg]] | [[/images/dig-cont/examp-dig12.jpg]] |
+| [[/images/dig-cont/examp-dig13.jpg]] |  |  |  |
 
 
 #### Training data needs
@@ -153,30 +153,37 @@ The digit type is a classical classification network, with 11 classes representi
 
 ## 3. Digits with rolling results ("dig-class100_XXX.tflite" & "dig-cont_XXX.tflite")
 
-This type of network tries to overcome the problem, that there are intermediate values, when a rolling digit is between two numbers. Previous this was the "N" class. In this network type, there are only 10 output neurons, representing the numbers 0 to 9. Out of the individual values an intermediate value of between two numbers can be calculated, representing e.g. 0.5.
+This type of network tries to overcome the problem, that there are intermediate values, when a rolling digit is between two numbers. Previous this was the "N" class. In this network type, there are also subdigit values trained, so that the intermediate state can be used as additional information for the algorithms. 
 
 
 #### Types of counters trained:
 
-|      |      |      |      |
-| ---- | ---- | ---- | ---- |
-|      |      |      |      |
-|      |      |      |      |
-|      |      |      |      |
-|      |      |      |      |
+|                                    |                                                              |                                                              |      |
+| ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ---- |
+| [[images/dig-cont/dig-cont_1.jpg]] | [[images/dig-cont/dig-cont_2a.jpg]]  [[images/dig-cont/dig-cont_2b.jpg]] | [[images/dig-cont/dig-cont_3a.jpg]]  [[images/dig-cont/dig-cont_3b.jpg]] [[images/dig-cont/dig-cont_3c.jpg]] |      |
+|                                    |                                                              |                                                              |      |
 
-
-
-#### Input
-
-* 20 x 32 RGB images
-
-#### Output
-
-* 10 neurons for image classification (last layer normalized to 1)
-  * Neuron 0 to 9 represent the corresponding numbers "0" to "9"
 
 
 #### Training data needs
 
-* tbd
+* RGB images, with minimum size: 20x32 pixel
+* Typically 100 - 200 images (1-2 for each possible position) 
+
+* Naming: x.y_ARBITRARY.jpg, where x.y = 0.0, 0.1, ... 9.9 representing the intermediate state
+
+#### CNN Technical details:
+
+##### Input
+
+* 20 x 32 RGB images
+
+#####   Output
+
+* **dig-cont**_XXX.tflite:
+  * 10 neurons representing the digits 0, 1, ... 9. The intermediate values are represented by weighted normalized values of two neighboring output neurons
+  * needs to be converted to angle with arctan-hyperbolicus function
+
+* **dig-class100**_XXX.tflite
+  * 100 neurons representing the classes from 0.0, 0.1, ... 9.8, 9.9
+
