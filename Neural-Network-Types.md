@@ -72,10 +72,6 @@ Example: `dig-class11_1410_s2_q.tflite`
 
 _______________________________________________________
 
-# !!! WORK IN PROGRESS !!!
-
-
-
 
 
 ## 1. Analog Pointer ("ana-cont_XXX.tflite" & "ana-class100_XXX.tflite")
@@ -86,10 +82,10 @@ There are two types of network structure, currently both are supported. The "cla
 
 #### Types of counters trained:
 
-|                                     |                            |                            |                            |
-| ----------------------------------- | -------------------------- | -------------------------- | -------------------------- |
-| [[/images/dig-cont/examp-ana1.jpg]] | [[/images/examp-ana2.jpg]] | [[/images/examp-ana3.jpg]] | [[/images/examp-ana4.jpg]] |
-| [[/images/examp-ana5.jpg]]          | [[/images/examp-ana6.jpg]] | [[/images/examp-ana7.jpg]] |                            |
+|                                     |                                     |                                     |                                     |
+| ----------------------------------- | ----------------------------------- | ----------------------------------- | ----------------------------------- |
+| [[/images/ana-cont/examp-ana1.jpg]] | [[/images/ana-cont/examp-ana2.jpg]] | [[/images/ana-cont/examp-ana3.jpg]] | [[/images/ana-cont/examp-ana4.jpg]] |
+| [[/images/ana-cont/examp-ana5.jpg]] | [[/images/ana-cont/examp-ana6.jpg]] | [[/images/ana-cont/examp-ana7.jpg]] |                                     |
 
 #### Training data needs
 
