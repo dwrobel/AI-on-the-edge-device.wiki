@@ -70,6 +70,10 @@ esptool write_flash 0x01000 bootloader.bin 0x08000 partitions.bin 0x10000 firmwa
 ```
 Maybe you need to specify the COM-port if it is not detected by default.
 
+With some Python installations this may not work and you’ll receive an error, try `python -m pip install esptool` or `pip3 install esptool`
+
+Further recommendations can be found on the [espressif webpage](https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html)
+
 ### 2. Using the Flash Tool from Espressif
 
 The flashing of the firmware can be done  with the "Flash Download Tool" from espressif, that can found [here](https://www.espressif.com/en/support/download/other-tools) 
