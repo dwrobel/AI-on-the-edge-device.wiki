@@ -29,13 +29,13 @@ Analyze the debugging output of the serial interface
 
 
 
-# Often observed problems
+## Often observed problems
 
-## Hardware failure
+### Hardware failure
   * Camera not working --> check the interface, test another module
   * Low cost module with only 2MB of PSRAM instead of 4MB --> image taking will fail first. This will never work due to too low memory
 
-## ROI misaligned
+### ROI misaligned
 
 ![image](https://user-images.githubusercontent.com/108122193/188264361-0f5038ce-d827-4096-93fb-5907d3b072b4.png)
 
@@ -44,14 +44,14 @@ This typically happens if you have suboptimal "Alignement Marks". A very simple 
 ![image](https://user-images.githubusercontent.com/108122193/188264752-c0f2a2be-0c22-40de-afaf-fd55b2eb4182.png)
 
 
-## My Analog Meter are recognized as Digital Counter or vice versa 
+### My Analog Meter are recognized as Digital Counter or vice versa 
 
 ![image](https://user-images.githubusercontent.com/108122193/188264783-6e297de6-851e-4a3e-a741-4006c66c04ed.png)
 
 1. First, check that your ROI are correctly defined (yey!)
 2. Second, verify that the name of your ROI analog and digital ROIs are different 
 
-## Recognition is working well, but number aren't sorted correctly
+### Recognition is working well, but number aren't sorted correctly
 
 You have to sort your ROI correctly. Select your ROI and click either "move next" or "move previous". Repeat until your ROI are correctly sorted
 
