@@ -46,7 +46,7 @@ This typically happens if you have suboptimal "Alignement Marks". A very simple 
 
 ### My Analog Meter are recognized as Digital Counter or vice versa 
 
-<img src="https://user-images.githubusercontent.com/108122193/188265470-001a392f-d1f4-46a3-b1e8-f29ec41c8621.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/108122193/188265470-001a392f-d1f4-46a3-b1e8-f29ec41c8621.png" width=40% height=40%>
 
 
 1. First, check that your ROI are correctly defined (yey!)
@@ -56,4 +56,4 @@ This typically happens if you have suboptimal "Alignement Marks". A very simple 
 
 You have to sort your ROI correctly (Bigger to smaller). Select your ROI and click either "move next" or "move previous". Repeat until your ROI are correctly sorted
 
-<img src="https://user-images.githubusercontent.com/108122193/188264916-03befff1-4e61-4370-bd5a-9168a88c57f2.png" width=30% height=30%>
+<img src="https://user-images.githubusercontent.com/108122193/188264916-03befff1-4e61-4370-bd5a-9168a88c57f2.png" width=50% height=50%>
