@@ -25,7 +25,7 @@ Analyze the debugging output of the serial interface
 
 **If you make an issue about this, please post these two information additionally** 
 
-* **Don't forget to remove your WLAN password in the serial log**
+**Don't forget to remove your WLAN password in the serial log**
 
 
 
@@ -45,7 +45,8 @@ This typically happens if you have suboptimal "Alignement Marks". A very simple 
 
 
 ### My Analog Meter are recognized as Digital Counter or vice versa 
-<img src="https://user-images.githubusercontent.com/108122193/188264783-6e297de6-851e-4a3e-a741-4006c66c04ed.png" width=50% height=50%>
+
+<img src="https://user-images.githubusercontent.com/108122193/188265470-001a392f-d1f4-46a3-b1e8-f29ec41c8621.png" width=50% height=50%>
 
 
 1. First, check that your ROI are correctly defined (yey!)
