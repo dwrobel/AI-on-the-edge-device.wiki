@@ -53,6 +53,6 @@ This typically happens if you have suboptimal "Alignement Marks". A very simple 
 
 ### Recognition is working well, but number aren't sorted correctly
 
-You have to sort your ROI correctly. Select your ROI and click either "move next" or "move previous". Repeat until your ROI are correctly sorted
+You have to sort your ROI correctly (Bigger to smaller). Select your ROI and click either "move next" or "move previous". Repeat until your ROI are correctly sorted
 
 ![image](https://user-images.githubusercontent.com/108122193/188264916-03befff1-4e61-4370-bd5a-9168a88c57f2.png)
