@@ -46,7 +46,7 @@ This typically happens if you have suboptimal "Alignement Marks". A very simple 
 
 ### My Analog Meter are recognized as Digital Counter or vice versa 
 
-![image](https://user-images.githubusercontent.com/108122193/188264783-6e297de6-851e-4a3e-a741-4006c66c04ed.png)
+![image](https://user-images.githubusercontent.com/108122193/188264783-6e297de6-851e-4a3e-a741-4006c66c04ed.png) 
 
 1. First, check that your ROI are correctly defined (yey!)
 2. Second, verify that the name of your ROI analog and digital ROIs are different 
