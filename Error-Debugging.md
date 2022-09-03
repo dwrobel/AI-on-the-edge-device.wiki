@@ -12,7 +12,7 @@
 
 Have a look into the log file (``/log/message/...``). 
 
-* If the log file is very short you need to enable a enhanced logging in the ``config.ini`` (Debug --> ``logfile = true``) .
+* If the log file is very short you need to enable a enhanced logging in the ``config.ini`` (Debug --> ``logfile = true``) . 
 
 
 
