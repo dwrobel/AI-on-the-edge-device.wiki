@@ -37,16 +37,16 @@ Analyze the debugging output of the serial interface
 
 ### ROI misaligned
 
-![image](https://user-images.githubusercontent.com/108122193/188264361-0f5038ce-d827-4096-93fb-5907d3b072b4.png)
+<img src="https://user-images.githubusercontent.com/108122193/188264361-0f5038ce-d827-4096-93fb-5907d3b072b4.png" width=30% height=30%>
 
 This typically happens if you have suboptimal "Alignement Marks". A very simple and working solution is to put put higly contrasted stickers on your meter and put "Alignement Marks" on it (see picture below)
 
-![image](https://user-images.githubusercontent.com/108122193/188264752-c0f2a2be-0c22-40de-afaf-fd55b2eb4182.png)
+<img src="https://user-images.githubusercontent.com/108122193/188264752-c0f2a2be-0c22-40de-afaf-fd55b2eb4182.png" width=30% height=30%>
 
 
 ### My Analog Meter are recognized as Digital Counter or vice versa 
+<img src="https://user-images.githubusercontent.com/108122193/188264783-6e297de6-851e-4a3e-a741-4006c66c04ed.png" width=50% height=50%>
 
-![image](https://user-images.githubusercontent.com/108122193/188264783-6e297de6-851e-4a3e-a741-4006c66c04ed.png) 
 
 1. First, check that your ROI are correctly defined (yey!)
 2. Second, verify that the name of your ROI analog and digital ROIs are different 
@@ -55,4 +55,4 @@ This typically happens if you have suboptimal "Alignement Marks". A very simple 
 
 You have to sort your ROI correctly (Bigger to smaller). Select your ROI and click either "move next" or "move previous". Repeat until your ROI are correctly sorted
 
-![image](https://user-images.githubusercontent.com/108122193/188264916-03befff1-4e61-4370-bd5a-9168a88c57f2.png)
+<img src="https://user-images.githubusercontent.com/108122193/188264916-03befff1-4e61-4370-bd5a-9168a88c57f2.png" width=30% height=30%>
