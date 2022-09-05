@@ -44,7 +44,7 @@ This typically happens if you have suboptimal "Alignement Marks". A very simple 
 <img src="https://user-images.githubusercontent.com/108122193/188264752-c0f2a2be-0c22-40de-afaf-fd55b2eb4182.png" width=30% height=30%>
 
 If after those adjustement you still have some issues, you can try to adjust your aligmenet settings in expert mode:
-<img src="https://user-images.githubusercontent.com/108122193/188382213-68c4a015-6582-4911-81bc-cdce8ef60ed2.png width=30% height=30%>
+<img src="https://user-images.githubusercontent.com/108122193/188382213-68c4a015-6582-4911-81bc-cdce8ef60ed2.png" width=30% height=30%>
 
 
 ### My Analog Meter are recognized as Digital Counter or vice versa 
