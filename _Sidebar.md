@@ -1,42 +1,37 @@
-### [[Home]]
+# General
+* [[Home]]
+* [[FAQs]]
+* [[Hardware Compatibility]]
+* [[Installation]]
+* [[Best Practice]]
+* [[Update Firmware and Web Interface]]
+* [[External LED]]
 
-[[Installation]]
+# Configuration
+* [[Graphical configuration]]
+* [[ROI Configuration]]
+* [[Configuration]]
+* [[Configuration Parameter Details]]
 
-[[Configuration]]
+# Advanced
+* [[External LED]]
+* [[Gasmeter Log Downloader]]
+* [[Integration Home Assistent]]
+* [[Migrate Old Config To New Config]]
 
-[[Graphical Configuration]]
+# Technical Background
+* [[Correction Algorithm]]
+* [[Integrated Functions]]
 
-[[ROI Configuration]]
+# Neural Network Background
+* [[Neural Network Types]]
+* [[Addditional Information]]
 
-[[Neural Network Types]]
+# Troubleshooting/Building
+* [[Frequent Reboots]]
+* [[Error Debugging]]
+* [[Build Instructions]]
+* [[Testing]]
 
-[[FAQs]] 
-
-
-
-<u>Technical Background:</u>
-
-[[Correction Algorithm]]
-
-
-
-[[Build Instructions]]
-
-[[Update]]
-
-[[Error Debugging]]
-
-
-
-### Neural Network Background
-
-[[Neural Network Types]]
-
-(link to other git-hub pages)
-
-* Digits
-	* [Overview](https://github.com/jomjol/neural-network-digital-counter-readout)
-	* [Background](https://github.com/jomjol/neural-network-digital-counter-readout/blob/master/Train_Network.md)
-* Analog
-	*  [Overview](https://github.com/jomjol/neural-network-analog-needle-readout)
-	* [Background](https://github.com/jomjol/neural-network-analog-needle-readout/blob/master/Train_Network.md)
+# Obsolete Pages
+* [[AI on the edge]]
