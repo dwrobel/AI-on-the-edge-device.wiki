@@ -15,8 +15,10 @@
 
 # Advanced
 * [[External LED]]
+* [[REST API]]
 * [[Gasmeter Log Downloader]]
 * [[Integration Home Assistent]]
+* [[Gasmeter Log Downloader]]
 * [[Migrate Old Config To New Config]]
 
 # Technical Background
