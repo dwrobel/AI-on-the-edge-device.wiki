@@ -30,3 +30,13 @@ binary_sensor:
    json_attributes_topic: "powermeter/main/json"
    icon: "mdi:alert-circle"
 ```
+### With REST
+
+without using mqtt you can set a sensor in hassio to read the value : 
+
+```
+- platform: rest
+  resource: http://###IP###/wasserzaehler.html
+  name: cold_water 
+  unit_of_measurement: "l"
+```
