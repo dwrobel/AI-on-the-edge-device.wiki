@@ -14,6 +14,7 @@
 * [[Configuration Parameter Details]]
 
 # Advanced
+* [[Install-a-rolling-(unstable)-release]]
 * [[External LED]]
 * [[REST API]]
 * [[Gasmeter Log Downloader]]
