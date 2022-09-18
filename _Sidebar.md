@@ -11,6 +11,7 @@
 * [[Graphical configuration]]
 * [[ROI Configuration]]
 * [[Configuration]]
+* [[Choosing the Model]]
 * [[Configuration Parameter Details]]
 
 # Advanced
