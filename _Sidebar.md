@@ -5,7 +5,6 @@
 * [[Installation]]
 * [[Best Practice]]
 * [[Update Firmware and Web Interface]]
-* [[External LED]]
 
 # Configuration
 * [[Graphical configuration]]
