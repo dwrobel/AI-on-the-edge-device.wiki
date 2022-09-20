@@ -1,9 +1,10 @@
-# OTA-Update
+# Over-The-Air (OTA) Update
 
 You can do an OTA (over-the-air) update via the graphical user interface.
-Just download the new firmware and the html from the repository:
+Grab the firmware from the
 
-* https://github.com/jomjol/AI-on-the-edge-device/tree/master/firmware
+ *  [Releases page](https://github.com/jomjol/AI-on-the-edge-device/releases) (Stable, tested versions), or the
+ *  [Automatically build development branch](https://github.com/jomjol/AI-on-the-edge-device/actions?query=branch%3Arolling) (experimental, untested versions)
 
 You need:
 * firmware.bin
