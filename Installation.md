@@ -52,9 +52,9 @@ It is also possible to use external LEDs for the illumination instead of the int
 
 ## Firmware flashing
 
-Grab the firmware from 
- - https://github.com/jomjol/AI-on-the-edge-device/releases (Stable, tested versions)
- - https://github.com/jomjol/AI-on-the-edge-device/actions?query=branch%3Arolling (experimental, untested versions)
+Grab the firmware from the
+ - [Releases page](https://github.com/jomjol/AI-on-the-edge-device/releases) (Stable, tested versions), or the
+ - [Automatically build development branch](https://github.com/jomjol/AI-on-the-edge-device/actions?query=branch%3Arolling) (experimental, untested versions)
 
 ### Flashing
 There are serveral options to flash the firmware. Here two are described
@@ -90,7 +90,7 @@ The firmware for the ESP32 consists of 3 parts and can be found [here](https://g
 
 Download and extract the Flash tool, after starting choose "Developer Mode", then "ESP32-DownloadTool" and you are in the setup of the flashing tool. Connect the ESP32-CAM with the USB-UART connection and identify the COM-Port. 
 
-**Attention**: if you reflashing the code again, it is strongly recommended to erase the flash memory before flashing the firmware. Especially if you used OTA in between, which might cause remaining information on the flash, to still boot from an old image in the OTA-area, which is not erased by a normal flash.
+:bangbang: **Attention** :bangbang:  if you reflashing the code again, it is strongly recommended to erase the flash memory before flashing the firmware. Especially if you used OTA in between, which might cause remaining information on the flash, to still boot from an old image in the OTA-area, which is not erased by a normal flash.
 
 But your ESP32 in bootloader mode and push start, then it will identify the board and you can configure the bin-configuration according to the following table:
 
@@ -107,13 +107,13 @@ Alternatively it can be directly flashed from the development environment - here
 ## SD-Card
 The program expects a SD-Card installed with certain directory and file structure in order to work properly. For the first setup make a copy of the SD-Card [subdirectory](https://github.com/jomjol/AI-on-the-edge-device/tree/master/sd-card) to the root of the sd-card.
 
-**Attention**: 
+### :bangbang: Attention :bangbang: 
 
 - Due to the limited availability of GPIOs (OV2640, Flash-Light, PSRAM & SD-Card) the communication mode to the SD card is limited to 1-line SD-Mode. It showed up, that this results in problems with very large SD-Cards (64GB, sometimes 32 GB) and some no name low cost SD-cards.
 - There must be no partition table on the SD-card (no GPT, but only MBR for the single partition)
 - Following setting are necessary for formating the SD-card: **SINGLE PARTITION, MBR, FAT32 - 32K.  NOT exFAT**
 
-**The ESP32 indicates problems with the SD card during startup with a fast not ending blinking. **
+**The ESP32 indicates problems with the SD card during startup with a fast not ending blinking.**
 **In this case, please try another SD card.** 
 
 ## WLan
