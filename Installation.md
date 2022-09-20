@@ -52,9 +52,14 @@ It is also possible to use external LEDs for the illumination instead of the int
 
 ## Firmware flashing
 
+Grab the firmware from 
+ - https://github.com/jomjol/AI-on-the-edge-device/releases (Stable, tested versions)
+ - https://github.com/jomjol/AI-on-the-edge-device/actions?query=branch%3Arolling (experimental, untested versions)
+
+### Flashing
 There are serveral options to flash the firmware. Here two are described
 
-### 1. Using esptool in python directly
+#### 1. Using esptool in python directly
 
 For this you need a python environment (e.g. Anaconda in Win10). 
 Here you need to install the esptool:
@@ -74,7 +79,7 @@ With some Python installations this may not work and you’ll receive an error, 
 
 Further recommendations can be found on the [espressif webpage](https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html)
 
-### 2. Using the Flash Tool from Espressif
+#### 2. Using the Flash Tool from Espressif
 
 The flashing of the firmware can be done  with the "Flash Download Tool" from espressif, that can found [here](https://www.espressif.com/en/support/download/other-tools) 
 
