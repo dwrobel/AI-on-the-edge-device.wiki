@@ -90,7 +90,7 @@ Further recommendations can be found on the [espressif webpage](https://docs.esp
 
 The flashing of the firmware can be done  with the "Flash Download Tool" from espressif, that can found [here](https://www.espressif.com/en/support/download/other-tools) 
 
-The firmware for the ESP32 consists of 3 parts and can be found [here](https://github.com/jomjol/AI-on-the-edge-device/tree/master/firmware).
+The firmware for the ESP32 consists of 3 parts and can be found [here](https://github.com/jomjol/AI-on-the-edge-device/releases).
 * bootloader.bin
 * partitions.bin
 * firmware.bin
