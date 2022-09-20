@@ -56,6 +56,13 @@ Grab the firmware from the
  - [Releases page](https://github.com/jomjol/AI-on-the-edge-device/releases) (Stable, tested versions), or the
  - [Automatically build development branch](https://github.com/jomjol/AI-on-the-edge-device/actions?query=branch%3Arolling) (experimental, untested versions)
 
+You need:
+*   partitions.bin
+*   bootloader.bin
+*   firmware.bin
+*   html.zip
+
+
 ### Flashing
 There are serveral options to flash the firmware. Here two are described
 
