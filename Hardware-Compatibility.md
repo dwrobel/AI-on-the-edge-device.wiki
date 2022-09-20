@@ -26,3 +26,7 @@ The experience with the camera only is based on single modules. It is well possi
 | DCX-OV2<br/>640-V2         |       | **okay**                          |
 | DC-26<br/>40-V3            |       | **okay**: 2x<br/>**NOT OKAY:** 1x |
 
+# Devices known to work
+Please add links to stores of which you know they work:
+ - https://arduino-projekte.info/produkt/esp32-cam-v2-integriertem-ch340-mit-ov2640-kamera-modul/ ? See https://github.com/jomjol/AI-on-the-edge-device/discussions/1041
+ - ...
