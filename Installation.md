@@ -51,7 +51,7 @@ It is also possible to use external LEDs for the illumination instead of the int
 
 
 ## Firmware flashing
-
+### Files
 Grab the firmware from the
  - [Releases page](https://github.com/jomjol/AI-on-the-edge-device/releases) (Stable, tested versions), or the
  - [Automatically build development branch](https://github.com/jomjol/AI-on-the-edge-device/actions?query=branch%3Arolling) (experimental, untested versions). Please have a look on https://github.com/jomjol/AI-on-the-edge-device/wiki/Install-a-rolling-%28unstable%29-release first!
@@ -80,7 +80,8 @@ Then connect the ESP32 with the USB-UART connector to the system, put it in boot
 esptool erase_flash
 esptool write_flash 0x01000 bootloader.bin 0x08000 partitions.bin 0x10000 firmware.bin
 ```
-Maybe you need to specify the COM-port if it is not detected by default.
+- Maybe you need to specify the COM-port if it is not detected by default.
+- If the erase command throws the error `A fatal error occurred: ESP32 ROM does not support function erase_flash.`, your `esptool` might be too old, see https://techoverflow.net/2022/02/08/how-to-fix-esp32-a-fatal-error-occurred-esp32-rom-does-not-support-function-erase_flash/
 
 With some Python installations this may not work and you’ll receive an error, try `python -m pip install esptool` or `pip3 install esptool`
 
@@ -89,11 +90,6 @@ Further recommendations can be found on the [espressif webpage](https://docs.esp
 #### 2. Using the Flash Tool from Espressif
 
 The flashing of the firmware can be done  with the "Flash Download Tool" from espressif, that can found [here](https://www.espressif.com/en/support/download/other-tools) 
-
-The firmware for the ESP32 consists of 3 parts and can be found [here](https://github.com/jomjol/AI-on-the-edge-device/releases).
-* bootloader.bin
-* partitions.bin
-* firmware.bin
 
 Download and extract the Flash tool, after starting choose "Developer Mode", then "ESP32-DownloadTool" and you are in the setup of the flashing tool. Connect the ESP32-CAM with the USB-UART connection and identify the COM-Port. 
 
