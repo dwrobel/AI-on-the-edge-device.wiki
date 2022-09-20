@@ -119,15 +119,15 @@ The program expects a SD-Card installed with certain directory and file structur
 **The ESP32 indicates problems with the SD card during startup with a fast not ending blinking.**
 **In this case, please try another SD card.** 
 
-## WLan
+## WLAN
 
-The access to the WLan is configured in the "wlan.ini" directly on the root directory of the sd-card. Just write the corresponding SSID and password before the startup of the ESP32. This file is hidden from external access (e.g. via Filemanager) to protect the password.
+The access to the WLAN is configured in the "wlan.ini" directly on the root directory of the sd-card. Just write the corresponding SSID and password before the startup of the ESP32. This file is hidden from external access (e.g. via Filemanager) to protect the password.
 
 After power on the connection status is indicated by 3x blinking of the red on board LED.
 
-WLan-Status indication:
+WLAN-Status indication:
 
 * **5 x** fast blinking (< 1 second): connection still pending
-* **3 x** slow blinking (1 second on/off): WLan connection established
+* **3 x** slow blinking (1 second on/off): WLAN connection established
 
-It is normal, that at first one or two times a pending connection is indicated.
+It is normal that at first one or two times a pending connection is indicated.
