@@ -2,8 +2,8 @@
 
 In the [Graphical Configuration Page](Graphical-configuration), you can choose different models depending on your needs.
 
-This page tries to help you on which model to select.
-For more technical/dept explanations have a look on [Neural-Network-Types](https://github.com/jomjol/AI-on-the-edge-device/wiki/Neural-Network-Types).
+This wiki page tries to help you on which model to select.
+For more technical/deeper explanations have a look on [Neural-Network-Types](https://github.com/jomjol/AI-on-the-edge-device/wiki/Neural-Network-Types).
 
 ## Digit Models
 
