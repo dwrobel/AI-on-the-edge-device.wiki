@@ -1,5 +1,5 @@
 # New
-See [README.md](code/README.md)
+See [README.md](../code/README.md)
 
 # Old
 
