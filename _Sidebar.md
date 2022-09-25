@@ -4,7 +4,7 @@
 * [[Hardware Compatibility]]
 * [[Installation]]
 * [[Best Practice]]
-* [[OTA: Update Firmware and Web Interface]]
+* [[OTA - Update Firmware and Web Interface]]
 
 # Configuration
 * [[Graphical configuration]]
