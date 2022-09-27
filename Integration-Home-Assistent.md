@@ -21,7 +21,7 @@ mqtt:
   binary_sensor:
     - name: "Main error meter AIOE"
       state_topic: "powermeter/main/error"
-      value_template: "{{ value != 'no error' }}"
+      value_template: "{%if value != 'no error' -%}ON{%-else-%}OFF{%-endif%}"
       json_attributes_topic: "powermeter/main/json"
       icon: "mdi:alert-circle"
 ```
