@@ -1,6 +1,23 @@
 # Hardware Compatibility
 
-There are different versions especially of the ESP32-CAM module and the camera available. Here is a list of tested versions and results:
+General Remark: similar "looking" Board can have major differences:
+
+- Processor
+- Ram (Size! & Type) -> this Project needs 4MB RAM!
+- Flashrom
+- Camera Modules
+- Antenna
+- Quality of Components
+- Manufacture Quality of the PCB and soldering
+- Different Components
+- "Clone" Components -> ESPxx
+- etc.
+
+This can cause different Power Consumption, Power Requirements, compatibility issues, etc.
+
+Most manufacturers and sellers buy what's cheap today on the asian markets. In the end, it looks like it is sometimes a trial and error approach which ESP32-CAM Module works reliable.
+
+Below you find some remarks and experiences from the community:
 
 # ESP32 core itself
 
@@ -26,7 +43,25 @@ The experience with the camera only is based on single modules. It is well possi
 | DCX-OV2<br/>640-V2         |       | **okay**                          |
 | DC-26<br/>40-V3            |       | **okay**: 2x<br/>**NOT OKAY:** 1x |
 
+
+
+# ESP32 Modules
+
+| Module                                                       | Image | Status                         |
+| ------------------------------------------------------------ | ----- | ------------------------------ |
+| ESP32CAM<br/>Different versions on the market! Especially the PSRAM is sometimes labeled wrong (Label: 4MB, Real: only 2 MB --> will not work!) |       | **okay**<br />with 4 MB PSRAM! |
+| ESP32-S3-EYE<br />No Flash LED, pins different used (e.g. LCD diskplay) |       | **NOT OKAY**                   |
+
+
+
+# SD-Cards
+
+Due to the limited free available gpios (due to all the extensions needed like: camera, sd-card, LED-flash, ...) the sd card is connected in 1-wire mode. There are some cards, that are compatible with the esp32cam module for unknown reasons.
+It is observed, that smaller cards (up to 4 GB) tend to be more stable and larger cards have more problems. But quite some exceptions in the forums (4 GB cards not working, 16 G cards working like a charm).
+
+
 # Devices known to work
+
 Please add links to stores of which you know they work:
  - https://arduino-projekte.info/produkt/esp32-cam-v2-integriertem-ch340-mit-ov2640-kamera-modul/ ? See https://github.com/jomjol/AI-on-the-edge-device/discussions/1041
  - ...
