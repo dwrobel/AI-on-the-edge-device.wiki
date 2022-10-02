@@ -76,6 +76,25 @@ template:
     availability: "{{ states('sensor.watermeter_value') not in ['unknown', 'unavailable', 'none'] }}"
 ```
 
+If you you want to have the consumption per day, you can use an [Utility Meter](https://www.home-assistant.io/integrations/utility_meter/).
+it is a helper and can be used to reset the total increasing values once a day
+
+```yaml
+utility_meter:
+  utility_meter_gas_per_day:
+    source: sensor.gasmeter_value
+    cycle: daily
+
+  utility_meter_water_per_day:
+    source: sensor.watermeter_value
+    cycle: daily
+```
+
+Note that you also can add it using the UI.
+
+
+
+
 ### Examples
 ![grafik](https://user-images.githubusercontent.com/1783586/193472069-4135736e-e63a-4afb-8009-5b97aa5c9ac5.png)
 
