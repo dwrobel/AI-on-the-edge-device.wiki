@@ -69,7 +69,7 @@ Then add a sensor for each property:
   device_class: duration
 ```
 
-If you want to convert the `m³` to `l`, use a tmeplate sensor:
+If you want to convert the `m³` to `l`, use a template sensor:
 ```yaml
 template:
   sensor:
@@ -78,7 +78,11 @@ template:
     state: "{{ states('sensor.watermeter_value')|float(default=0) * 1000 }}" # Convert 1 m3 => 1000 l
     unit_of_measurement: l
     availability: "{{ states('sensor.watermeter_value') not in ['unknown', 'unavailable', 'none'] }}"
-``` 
+```
+
+For a gasmeter, you can also add it to the [Energy Dashboard](https://www.home-assistant.io/home-energy-management/):
+![grafik](https://user-images.githubusercontent.com/1783586/193471893-d8ab8f5f-0906-4076-8926-8b5a69a24bce.png)
+
 
 
 
