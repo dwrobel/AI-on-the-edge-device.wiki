@@ -1,5 +1,42 @@
-## Integration into Home Assistant
+# Integration into Home Assistant
+There are 2 ways to get the data into your Home Assistant:
+1. Using MQTT
+2. Using REST calls
 
+The first one is the easier way if you already have MQTT in use for other sensors.
+
+## Using MQTT
+
+
+## Using REST
+When using REST, Home Assistant has to periodically call an URL on the ESP32 which in return provides JSON formated data:
+`http://<IP>/json`
+This would return:
+```JSON
+{
+"main":
+  {
+    "value": "512.3020",
+    "raw": "0512.3020",
+    "error": "no error",
+    "rate": 0.000000,
+    "timestamp": "2022-10-02T20:32:06"
+  }
+}
+```
+
+Instead of getting JSON, you can also access plain values using the following URLs:
+ - `http://<IP>/value.html?all=true&type=value`
+ - `http://<IP>/value.html?all=true&type=raw`
+ - `http://<IP>/value.html?all=true&type=error`
+ - `http://<IP>/value.html?all=true&type=prevalue`
+
+
+
+***
+
+
+# old
 To add Mqtt fields to Home Assistant you have to add those into your `configuration.yaml`. I use this project for electricity meter there for I put `unit_of_measurement` "kWh". Don't forget to update your Mqtt topic instead of mines `powermeter`. In the same way you can add others if you use multiple rows reading.
 
 ```yml
