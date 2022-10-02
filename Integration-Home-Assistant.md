@@ -119,9 +119,14 @@ last_reset_value_template: '1970-01-01T00:00:00+00:00'
 However currently it only supports energy like gas and electricity, but not water.
 To have similar statistics for water is a bit tricky, you need to use an Statistics Diagram Card (Use the UI to add it).
 
-xxx
-
-
+The Statistics Graph needs to have the "state_class" set to "measurement", see https://community.home-assistant.io/t/statistics-graph-just-keeps-going-up/335516/5, so you have to create template sensors for this:
+```yaml
+  - name: "Watermeter in l 2"
+    unique_id: watermeter_in_l_2
+    state: "{{ states('sensor.watermeter_in_l') }}"
+    unit_of_measurement: l
+    state_class: measurement
+```
 
 ## Using REST
 When using REST, Home Assistant has to periodically call an URL on the ESP32 which in return provides JSON formated data:
