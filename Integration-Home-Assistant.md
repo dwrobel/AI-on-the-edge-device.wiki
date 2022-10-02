@@ -32,6 +32,29 @@ Instead of getting JSON, you can also access plain values using the following UR
  - `http://<IP>/value.html?all=true&type=prevalue`
 
 
+To do such a REST call, you need to create a REST sensor:
+```yaml
+sensor:
+- platform: rest
+  name: "Gasmeter JSON" 
+  resource: http://<IP>/json
+  json_attributes:
+    - main
+  value_template: '{{ value_json.value }}'
+  headers:
+    Content-Type: application/json
+  scan_interval: 60
+
+template:
+  sensor:
+  - name: "Gasmeter Value from JSON"
+    unique_id: gas_meter_value_from_json
+    state: "{{ state_attr('sensor.gasmeter_json','main')['value'] }}"
+    unit_of_measurement: 'm³'
+
+```
+See also https://community.home-assistant.io/t/rest-sensor-nested-json/243420/9
+
 
 ***
 
