@@ -97,16 +97,6 @@ Note that you also can add it using the UI.
 
 ![grafik](https://user-images.githubusercontent.com/1783586/193472091-1484aac4-ddc2-48ba-896c-28370963fc2d.png)
 
-
-### Energy dashboard
-For a gasmeter, you can also add it to the [Energy Dashboard](https://www.home-assistant.io/home-energy-management/):
-![grafik](https://user-images.githubusercontent.com/1783586/193471893-d8ab8f5f-0906-4076-8926-8b5a69a24bce.png)
-
-How ever you need to add following entry to each MQTT sensor for this:
-```yaml
-last_reset_value_template: '1970-01-01T00:00:00+00:00'
-```
-
 ### Statistics
 Creating Statistics (eg. usage per day) is easy using the [Energy Dashboard](https://www.home-assistant.io/home-energy-management/):
 ![grafik](https://user-images.githubusercontent.com/1783586/193471893-d8ab8f5f-0906-4076-8926-8b5a69a24bce.png)
@@ -119,7 +109,7 @@ last_reset_value_template: '1970-01-01T00:00:00+00:00'
 However currently it only supports energy like gas and electricity, but not water.
 To have similar statistics for water is a bit tricky, you need to use an Statistics Diagram Card (Use the UI to add it).
 
-The Statistics Graph needs to have the "state_class" set to "measurement", see https://community.home-assistant.io/t/statistics-graph-just-keeps-going-up/335516/5, so you have to create template sensors for this:
+The Statistics Graph needs to have the `state_class` set to `measurement`, see https://community.home-assistant.io/t/statistics-graph-just-keeps-going-up/335516/5, so you have to create template sensors for this:
 ```yaml
   - name: "Watermeter in l 2"
     unique_id: watermeter_in_l_2
