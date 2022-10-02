@@ -18,7 +18,6 @@ Then add a sensor for each property:
   state_class: total_increasing
   device_class: gas
   icon: 'mdi:fire'
-  last_reset_value_template: '1970-01-01T00:00:00+00:00'
 
 - platform: mqtt
   name: "Gasmeter Rate"
@@ -28,7 +27,6 @@ Then add a sensor for each property:
   state_class: measurement
   device_class: gas
   icon: 'mdi:fire'
-  last_reset_value_template: '1970-01-01T00:00:00+00:00'
 
 - platform: mqtt
   name: "Gasmeter Uptime"
@@ -48,7 +46,6 @@ Then add a sensor for each property:
   state_class: total_increasing
   device_class: gas # There is no class for water, use 'gas' instead
   icon: 'mdi:fire'
-  last_reset_value_template: '1970-01-01T00:00:00+00:00'
 
 - platform: mqtt
   name: "Watermeter Rate"
@@ -58,7 +55,6 @@ Then add a sensor for each property:
   state_class: measurement
   device_class: gas # There is no class for water, use 'gas' instead
   icon: 'mdi:fire'
-  last_reset_value_template: '1970-01-01T00:00:00+00:00'
 
 - platform: mqtt
   name: "Watermeter Uptime"
@@ -82,9 +78,10 @@ template:
 
 For a gasmeter, you can also add it to the [Energy Dashboard](https://www.home-assistant.io/home-energy-management/):
 ![grafik](https://user-images.githubusercontent.com/1783586/193471893-d8ab8f5f-0906-4076-8926-8b5a69a24bce.png)
-
-
-
+How ever you need to add following entry to each sensor for this:
+```yaml
+last_reset_value_template: '1970-01-01T00:00:00+00:00'
+```
 
 ## Using REST
 When using REST, Home Assistant has to periodically call an URL on the ESP32 which in return provides JSON formated data:
