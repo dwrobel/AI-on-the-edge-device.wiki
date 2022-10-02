@@ -118,6 +118,21 @@ The Statistics Graph needs to have the `state_class` set to `measurement`, see h
     state_class: measurement
 ```
 
+### InfluxDb Graphs
+If you have setup InfluxDB already, it might be easier to fetch statistics from there, eg. daily usage:
+```
+from(bucket: "HomeAssistant")
+|> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+  |> filter(fn: (r) => r["entity_id"] == "wasserverbrauch_tag")
+  |> filter(fn: (r) => r["_field"] == "value")
+  |> timeShift(duration: -1d)
+  |> aggregateWindow(every: 1d, fn: max, createEmpty: false)
+  |> yield(name: "mean")
+```
+
+![grafik](https://user-images.githubusercontent.com/1783586/193473347-c81fc301-c52f-4af0-9fcb-56fab12cacac.png)
+
+
 ## Using REST
 When using REST, Home Assistant has to periodically call an URL on the ESP32 which in return provides JSON formated data:
 `http://<IP>/json`
