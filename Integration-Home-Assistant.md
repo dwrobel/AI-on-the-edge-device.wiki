@@ -6,6 +6,80 @@ There are 2 ways to get the data into your Home Assistant:
 The first one is the easier way if you already have MQTT in use for other sensors.
 
 ## Using MQTT
+First make sure with an MQTT client (for example [MQTT Explorer](http://mqtt-explorer.com/)) that MQTT works as expected!
+
+Then add a sensor for each property:
+```yaml
+- platform: mqtt
+  name: "Gasmeter Value"
+  unique_id: gasmeter_value
+  state_topic: "gaszaehler/main/value"
+  unit_of_measurement: 'm³'
+  state_class: total_increasing
+  device_class: gas
+  icon: 'mdi:fire'
+  last_reset_value_template: '1970-01-01T00:00:00+00:00'
+
+- platform: mqtt
+  name: "Gasmeter Rate"
+  unique_id: gasmeter_rate
+  state_topic: "gaszaehler/main/rate"
+  unit_of_measurement: 'm³/h'
+  state_class: measurement
+  device_class: gas
+  icon: 'mdi:fire'
+  last_reset_value_template: '1970-01-01T00:00:00+00:00'
+
+- platform: mqtt
+  name: "Gasmeter Uptime"
+  unique_id: gasmeter_uptime
+  state_topic: "gaszaehler/uptime"
+  unit_of_measurement: "s"
+  state_class: measurement
+  device_class: duration
+
+  
+# Watermeter
+- platform: mqtt
+  name: "Watermeter Value"
+  unique_id: watermeter_value
+  state_topic: "wasserzaehler/main/value"
+  unit_of_measurement: 'm³'
+  state_class: total_increasing
+  device_class: gas # There is no class for water, use 'gas' instead
+  icon: 'mdi:fire'
+  last_reset_value_template: '1970-01-01T00:00:00+00:00'
+
+- platform: mqtt
+  name: "Watermeter Rate"
+  unique_id: watermeter_rate
+  state_topic: "wasserzaehler/main/rate"
+  unit_of_measurement: 'm³/h'
+  state_class: measurement
+  device_class: gas # There is no class for water, use 'gas' instead
+  icon: 'mdi:fire'
+  last_reset_value_template: '1970-01-01T00:00:00+00:00'
+
+- platform: mqtt
+  name: "Watermeter Uptime"
+  unique_id: watermeter_uptime
+  state_topic: "wasserzaehler/uptime"
+  unit_of_measurement: "s"
+  state_class: measurement
+  device_class: duration
+```
+
+If you want to convert the `m³` to `l`, use a tmeplate sensor:
+```yaml
+template:
+  sensor:
+  - name: "Watermeter in l"
+    unique_id: watermeter_in_l
+    state: "{{ states('sensor.watermeter_value')|float(default=0) * 1000 }}" # Convert 1 m3 => 1000 l
+    unit_of_measurement: l
+    availability: "{{ states('sensor.watermeter_value') not in ['unknown', 'unavailable', 'none'] }}"
+``` 
+
 
 
 ## Using REST
