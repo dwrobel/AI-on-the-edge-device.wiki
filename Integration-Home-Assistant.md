@@ -76,6 +76,13 @@ template:
     availability: "{{ states('sensor.watermeter_value') not in ['unknown', 'unavailable', 'none'] }}"
 ```
 
+### Examples
+![grafik](https://user-images.githubusercontent.com/1783586/193472069-4135736e-e63a-4afb-8009-5b97aa5c9ac5.png)
+
+![grafik](https://user-images.githubusercontent.com/1783586/193472091-1484aac4-ddc2-48ba-896c-28370963fc2d.png)
+
+
+### Energy dashboard
 For a gasmeter, you can also add it to the [Energy Dashboard](https://www.home-assistant.io/home-energy-management/):
 ![grafik](https://user-images.githubusercontent.com/1783586/193471893-d8ab8f5f-0906-4076-8926-8b5a69a24bce.png)
 
