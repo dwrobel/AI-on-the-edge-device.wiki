@@ -78,7 +78,8 @@ template:
 
 For a gasmeter, you can also add it to the [Energy Dashboard](https://www.home-assistant.io/home-energy-management/):
 ![grafik](https://user-images.githubusercontent.com/1783586/193471893-d8ab8f5f-0906-4076-8926-8b5a69a24bce.png)
-How ever you need to add following entry to each sensor for this:
+
+How ever you need to add following entry to each MQTT sensor for this:
 ```yaml
 last_reset_value_template: '1970-01-01T00:00:00+00:00'
 ```
