@@ -183,9 +183,9 @@ See also https://community.home-assistant.io/t/rest-sensor-nested-json/243420/9
 
 #### Photo
 REST can also be used to show the photo the last ran:
-![grafik](https://user-images.githubusercontent.com/1783586/193545605-23962b6c-6ff3-4d8e-9fcd-af74bc347ef7.png)
+![grafik](https://user-images.githubusercontent.com/1783586/193546075-b247942f-9106-47a4-a64b-42ff96dd9078.png)
 
-Ta access it, use `http://<IP>/img_tmp/alg_roi.jpg` resp `http://<IP>/img_tmp/raw.jpg`.
+To access it, use `http://<IP>/img_tmp/alg_roi.jpg` resp `http://<IP>/img_tmp/raw.jpg`.
 
 ***
 
