@@ -6,7 +6,7 @@ There are 2 ways to get the data into your Home Assistant:
 The first one is the easier way if you already have MQTT in use for other sensors.
 
 ## Using MQTT
-First make sure with an MQTT client (for example [MQTT Explorer](http://mqtt-explorer.com/)) that MQTT works as expected!
+First make sure with an MQTT client (for example [MQTT Explorer](http://mqtt-explorer.com/)) that MQTT works as expected and to get a list of the available topics!
 
 Then add a sensor for each property:
 ```yaml
