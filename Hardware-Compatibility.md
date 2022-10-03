@@ -6,7 +6,7 @@ General Remark: similar "looking" Board can have major differences:
 - Ram (Size! & Type) -> this Project needs 4MB RAM!
 - Flashrom
 - Camera Modules
-- Antenna
+- Onboard/External Antenna
 - Quality of Components
 - Manufacture Quality of the PCB and soldering
 - Different Components
@@ -15,7 +15,7 @@ General Remark: similar "looking" Board can have major differences:
 
 This can cause different Power Consumption, Power Requirements, compatibility issues, etc.
 
-Most manufacturers and sellers buy what's cheap today on the asian markets. In the end, it looks like it is sometimes a trial and error approach which ESP32-CAM Module works reliable.
+Most manufacturers and sellers buy what's cheap today on the Asian markets. In the end, it looks like it is sometimes a trial and error approach which ESP32-CAM Module works reliable.
 
 Below you find some remarks and experiences from the community:
 
@@ -65,3 +65,6 @@ It is observed, that smaller cards (up to 4 GB) tend to be more stable and large
 Please add links to stores of which you know they work:
  - https://arduino-projekte.info/produkt/esp32-cam-v2-integriertem-ch340-mit-ov2640-kamera-modul/ ? See https://github.com/jomjol/AI-on-the-edge-device/discussions/1041
  - ...
+
+# Weak Wifi
+The ESP32-CAM supports an external antenna. It requires some soldering skills but can improve the connection quality. See https://randomnerdtutorials.com/esp32-cam-connect-external-antenna/
